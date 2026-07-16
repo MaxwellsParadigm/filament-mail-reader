@@ -1,0 +1,8934 @@
+[
+  {
+    "code": "0",
+    "day": 0,
+    "week": 1,
+    "seq": 0,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Canary",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "Your Status as a TFC Crew Member",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "0",
+    "day": 0,
+    "week": 1,
+    "seq": 0,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Aubergine"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Aubergine",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "TFC 승무원 자격",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "0",
+    "day": 0,
+    "week": 1,
+    "seq": 0,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Marmalade"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Marmalade",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "TFC 승무원 자격",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "0.0",
+    "day": 0,
+    "week": 1,
+    "seq": 0,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Juniper",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "TFC 승무원 자격",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "1",
+    "day": 1,
+    "week": 1,
+    "seq": 1,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Vermillion"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Vermillion",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "TFC 승무원 자격",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "1",
+    "day": 1,
+    "week": 1,
+    "seq": 1,
+    "starter": "TFC",
+    "utterances": [
+      {
+        "author": "TFC",
+        "external": true
+      }
+    ],
+    "participants": [
+      "TFC"
+    ],
+    "audience": [
+      "Pistachio"
+    ],
+    "externalName": "TFC",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Pistachio",
+    "richestId": "0",
+    "subject": {
+      "en": "Your Status as a TFC Crew Member",
+      "fr": "Votre statut de membre TFC",
+      "de": "Ihr Status als TFC-Besatzungsmitglied",
+      "ru": "Ваш статус как члена экипажа",
+      "jp": "フィラメント会社船員状態",
+      "ko": "TFC 승무원 자격",
+      "pt": "Seu Status como tripulante da CF",
+      "zhs": "你的费勒门公司船员状态",
+      "zht": "妳的費勒門公司船員狀態"
+    }
+  },
+  {
+    "code": "1.1",
+    "day": 1,
+    "week": 1,
+    "seq": 1.1,
+    "starter": "Alabaster Alert System",
+    "utterances": [
+      {
+        "author": "Alabaster Alert System",
+        "external": true
+      }
+    ],
+    "participants": [
+      "Alabaster Alert System"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": "Alabaster Alert System",
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "1",
+    "subject": {
+      "en": "[Do not reply] You have arrived.",
+      "fr": "[Ne pas répondre] Vous êtes arrivés.",
+      "de": "[Nicht antworten] Sie sind angekommen.",
+      "ru": "[Не требует ответа] Вы прибыли.",
+      "jp": "「返信禁止」到着通信",
+      "ko": "[발신 전용] 목적지에 도착했습니다.",
+      "pt": "[Não Responda] Você chegou.",
+      "zhs": "[请勿回复]你已抵达。",
+      "zht": "[請勿回復]妳已抵達。"
+    }
+  },
+  {
+    "code": "1.2",
+    "day": 1,
+    "week": 1,
+    "seq": 1.2,
+    "starter": "Swan",
+    "utterances": [
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "Swan"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": "Swan",
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "2",
+    "subject": {
+      "en": "Good Luck!",
+      "fr": "Bonne chance !",
+      "de": "Viel Erfolg!",
+      "ru": "Удачи!",
+      "jp": "幸運を祈ります！",
+      "ko": "행운을 빕니다!",
+      "pt": "Boa Sorte!",
+      "zhs": "祝你好运！",
+      "zht": "祝妳好運！"
+    }
+  },
+  {
+    "code": "1.3",
+    "day": 1,
+    "week": 1,
+    "seq": 1.3,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "3",
+    "subject": {
+      "en": "RE: \"No good can be done on a day absent of breakfast.\" - J.P.J. Simmons ",
+      "fr": "« Une journée sans petit-déjeuner n'annonce rien de bon. » - J.P.J. Simmons",
+      "de": "„An einem Tag ohne Frühstück kann nichts Gutes vollbracht werden.“ – J. P. J. Simmons",
+      "ru": "«День, начавшийся без завтрака, — плохой день». — Дж. П. Симмонс",
+      "jp": "RE: 完璧な一日は朝飯抜きべからず。　＿J.P.J.サイモンズ",
+      "ko": "\"아침을 거른 날에는 아무 것도 이룰 수 없다.\" - J.P.J. 시몬스",
+      "pt": "RE: \"Um dia não começa sem um bom café da manhã\" - J.P.J. Simmons",
+      "zhs": "回复：“没有早餐的一天是不美好的一天。”——J.P.J. 西蒙斯",
+      "zht": "回復：“沒有早餐的壹天是不美好的壹天。”——J.P.J. 西蒙斯"
+    }
+  },
+  {
+    "code": "1.4",
+    "day": 1,
+    "week": 1,
+    "seq": 1.4,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "4",
+    "subject": {
+      "en": "Mandatory Health Evaluations",
+      "fr": "Examens obligatoires de santé",
+      "de": "Obligatorische Gesundheitsuntersuchungen",
+      "ru": "Обязательное медицинское освидетельствование",
+      "jp": "強制健康診察",
+      "ko": "의무 건강 검진",
+      "pt": "Consultas Médicas Obrigatórias",
+      "zhs": "强制体检",
+      "zht": "強制體檢"
+    }
+  },
+  {
+    "code": "2.1",
+    "day": 2,
+    "week": 1,
+    "seq": 2.1,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "5",
+    "subject": {
+      "en": "Augmentation Upkeep and Repair",
+      "fr": "Entretien et réparation des augmentations",
+      "de": "Wartung und Reparatur von Augmentierungen",
+      "ru": "Ремонт и обслуживание аугментаций",
+      "jp": "強化装置のメンテナンス及び修復について。",
+      "ko": "신체 개조 유지 및 보수",
+      "pt": "Manutenção e Reparo de Melhorias",
+      "zhs": "强化装置维护和修理",
+      "zht": "強化裝置維護和修理"
+    }
+  },
+  {
+    "code": "2.2",
+    "day": 2,
+    "week": 1,
+    "seq": 2.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "7",
+    "subject": {
+      "en": "Essential Maintenance",
+      "fr": "Entretien essentiel",
+      "de": "Dringende Wartungsarbeiten",
+      "ru": "Необходимое техобслуживание",
+      "jp": "重要メンテナンスについて。",
+      "ko": "필수 정비",
+      "pt": "Manuteção Vital",
+      "zhs": "重要维护",
+      "zht": "重要維護"
+    }
+  },
+  {
+    "code": "2.3",
+    "day": 2,
+    "week": 1,
+    "seq": 2.3,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Juniper",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "7",
+    "subject": {
+      "en": "RE: Cryosleep Side Effects",
+      "fr": "RE: Effets secondaires du sommeil cryogénique",
+      "de": "AW: Nebenwirkungen der Kryostase",
+      "ru": "Тема: Побочные эффекты криосна",
+      "jp": "RE：冷凍休眠の副作用",
+      "ko": "RE: 냉동 수면 부작용",
+      "pt": "RE: Efeitos Colaterais do Sono Criogênico",
+      "zhs": "回复：低温休眠副作用",
+      "zht": "回復：低溫休眠副作用"
+    }
+  },
+  {
+    "code": "2.3",
+    "day": 2,
+    "week": 1,
+    "seq": 2.3,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "8",
+    "subject": {
+      "en": "Engine Non-Fatal System Error",
+      "fr": "Erreur système mineure dans le moteur",
+      "de": "Triebwerke, nicht schwerwiegender Systemfehler",
+      "ru": "Некритичная системная неисправность двигателя",
+      "jp": "エンジンの非致命的システムエラー",
+      "ko": "비치명적 엔진 오류",
+      "pt": "Falha Não-Fatal dos Sistemas do Motor",
+      "zhs": "引擎非致命系统错误",
+      "zht": "引擎非致命系統錯誤"
+    }
+  },
+  {
+    "code": "2.4",
+    "day": 2,
+    "week": 1,
+    "seq": 2.4,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "8",
+    "subject": {
+      "en": "Navigation Systems Maintenance",
+      "fr": "Systèmes de Navigation Maintenance",
+      "de": "Navigationssysteme Wartung",
+      "ru": "Навигационные системы Обслуживание",
+      "jp": "Navigation Systems Maintenance",
+      "ko": "운항 시스템 점검",
+      "pt": "",
+      "zhs": "Navigation Systems Maintenance",
+      "zht": "Navigation Systems Maintenance"
+    }
+  },
+  {
+    "code": "2.50",
+    "day": 2,
+    "week": 1,
+    "seq": 2.5,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper"
+    ],
+    "audience": [
+      "Canary",
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "9",
+    "subject": {
+      "en": "Nav Report",
+      "fr": "Rapport de navigation",
+      "de": "Nav-Bericht",
+      "ru": "Навигационный отчёт",
+      "jp": "ナビゲーション　レポート",
+      "ko": "운항 보고서",
+      "pt": "Relatório de Navegação",
+      "zhs": "导航报告",
+      "zht": "導航報告"
+    }
+  },
+  {
+    "code": "3.1",
+    "day": 3,
+    "week": 1,
+    "seq": 3.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "10",
+    "subject": {
+      "en": "A word on research protocol.",
+      "fr": "Un mot sur le protocole de recherche.",
+      "de": "Ein Wort zum Thema „Regeln der Forschungsarbeit“",
+      "ru": "Несколько слов о протоколе исследований.",
+      "jp": "調査協定書について。",
+      "ko": "연구 계획에 대해 한 마디.",
+      "pt": "Sobre Protocolos de Pesquisa",
+      "zhs": "关于调查协议。",
+      "zht": "關於調查協議。"
+    }
+  },
+  {
+    "code": "3.2",
+    "day": 3,
+    "week": 1,
+    "seq": 3.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "11",
+    "subject": {
+      "en": "RE: I could use a favour",
+      "fr": "RE: J'ai besoin d'un service",
+      "de": "AW: Bitte um einen Gefallen",
+      "ru": "Тема: Помощь не помешает",
+      "jp": "RE：協力要請",
+      "ko": "RE: 도움이 필요해요",
+      "pt": "RE: Eu preciso de uma mãozinha",
+      "zhs": "回复：我需要帮助",
+      "zht": "回復：我需要幫助"
+    }
+  },
+  {
+    "code": "3.3",
+    "day": 3,
+    "week": 1,
+    "seq": 3.3,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "12",
+    "subject": {
+      "en": "Thanks for your cooperation! Now a moment to talk about the mandatory exercise regime.",
+      "fr": "Merci de votre coopération ! Maintenant, parlons du programme d'exercice obligatoire.",
+      "de": "Vielen Dank für eure Mitarbeit! Nun ein paar Worte zum obligatorischen Trainingsprogramm.",
+      "ru": "Благодарю за сотрудничество! А теперь поговорим о режиме обязательных упражнений.",
+      "jp": "協力に感謝！それから、強制鍛錬について",
+      "ko": "협조해줘서 고마워요! 이제 잠시 의무 운동 일정에 대해 할 말이 있어요.",
+      "pt": "Obrigada pela sua colaboração! Agora, vamos falar sobre o regime obrigatório de exercícios físicos.",
+      "zhs": "感谢你的合作！现在，来谈谈强制锻炼制度吧。",
+      "zht": "感謝妳的合作！現在，來談談強制鍛煉制度吧。"
+    }
+  },
+  {
+    "code": "3.4",
+    "day": 3,
+    "week": 1,
+    "seq": 3.4,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "8",
+    "subject": {
+      "en": "RE: Tea Run",
+      "fr": "RE: Thé ou café ?",
+      "de": "RE: Tee/Kaffee",
+      "ru": "Тема: Чаепитие",
+      "jp": "RE:お茶会",
+      "ko": "RE: 차",
+      "pt": "RE: Corrida do Chá",
+      "zhs": "回复：茶会",
+      "zht": "回復：茶會"
+    }
+  },
+  {
+    "code": "4.1",
+    "day": 4,
+    "week": 1,
+    "seq": 4.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "13",
+    "subject": {
+      "en": "Spacewalk Request",
+      "fr": "Requête pour une sortie dans l'espace",
+      "de": "Antrag Außenbordeinsatz",
+      "ru": "Запрос на выход в космос",
+      "jp": "船外作業届け",
+      "ko": "우주 유영 요청",
+      "pt": "",
+      "zhs": "舱外活动申请",
+      "zht": "艙外活動申請"
+    }
+  },
+  {
+    "code": "4.1",
+    "day": 4,
+    "week": 1,
+    "seq": 4.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Marmalade",
+    "richestId": "12",
+    "subject": {
+      "en": "RE: Space Walk Request",
+      "fr": "RE: Requête pour une sortie dans l'espace",
+      "de": "AW: Antrag Außenbordeinsatz",
+      "ru": "Тема: Запрос на выход в космос",
+      "jp": "RE:船外作業届け",
+      "ko": "RE: 우주 유영 요청",
+      "pt": "RE: Requerimento de Caminhada Espacial",
+      "zhs": "回复：舱外活动申请",
+      "zht": "回復：艙外活動申請"
+    }
+  },
+  {
+    "code": "4.15",
+    "day": 4,
+    "week": 1,
+    "seq": 4.15,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "juniper",
+      "Swan"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "14",
+    "subject": {
+      "en": "RE: Space Walk Request",
+      "fr": "RE: Requête pour une sortie dans l'espace",
+      "de": "AW: Antrag Außenbordeinsatz",
+      "ru": "Тема: Запрос на выход в космос",
+      "jp": "RE:船外作業届け",
+      "ko": "RE: 우주 유영 요청",
+      "pt": "RE: Requerimento de Caminhada Espacial",
+      "zhs": "回复：舱外活动申请",
+      "zht": "回復：艙外活動申請"
+    }
+  },
+  {
+    "code": "4.2",
+    "day": 4,
+    "week": 1,
+    "seq": 4.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "pistachio"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "10",
+    "subject": {
+      "en": "Essential Maintenance Complete. Thanks for holding your requests, no throw 'em at me!",
+      "fr": "Entretien essentiel terminé. Merci d'avoir conservé vos requêtes, maintenant, balancez-les !",
+      "de": "Dringende Wartungsarbeiten abgeschlossen. Danke fürs Warten mit euren Anfragen, bombardiert mich jetzt mit ihnen!",
+      "ru": "Необходимое техобслуживание завершено. Спасибо, что не грузили меня запросами. Можно начинать!",
+      "jp": "重要メンテナンス完成、ご協力ありがとう！さあ、メンテナンス要請をどんどん投げてこい！",
+      "ko": "필수 정비 끝. 그 동안 기다려줘서 고마워요. 이제 정비할 것이 있으면 뭐든 말하세요!",
+      "pt": "Obrigado pela compreensão, a manutenção está concluída, já podem tacar jobs!",
+      "zhs": "重要维护已完成。非常感谢你们的配合，现在把想要提出的维护请求统统砸向我吧！",
+      "zht": "重要維護已完成。非常感謝妳們的配合，現在把想要提出的維護請求統統砸向我吧！"
+    }
+  },
+  {
+    "code": "4.25",
+    "day": 4,
+    "week": 1,
+    "seq": 4.25,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "11",
+    "subject": {
+      "en": "RE: Camera Footage",
+      "fr": "RE: Séquences vidéo",
+      "de": "AW: Videoaufzeichnungen",
+      "ru": "Тема: Записи камеры",
+      "jp": "RE: 録画テープについて",
+      "ko": "RE: 카메라 영상",
+      "pt": "RE: Gravação das Câmeras",
+      "zhs": "回复：录像记录",
+      "zht": "回復：錄像記錄"
+    }
+  },
+  {
+    "code": "4.4",
+    "day": 4,
+    "week": 1,
+    "seq": 4.4,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "10",
+    "subject": {
+      "en": "Essential Maintenance Complete. Thanks for holding your requests, now throw 'em at me!",
+      "fr": "Entretien essentiel terminé. Merci d'avoir conservé vos requêtes, maintenant, balancez-les !",
+      "de": "Dringende Wartungsarbeiten abgeschlossen. Danke fürs Warten mit euren Anfragen, bombardiert mich jetzt mit ihnen!",
+      "ru": "Необходимое техобслуживание завершено. Спасибо, что не грузили меня запросами. Можно начинать!",
+      "jp": "重要メンテナンス完成、ご協力ありがとう！さあ、メンテナンス要請をどんどん投げてこい！",
+      "ko": "필수 정비 끝. 그 동안 기다려줘서 고마워요. 이제 정비할 것이 있으면 뭐든 말하세요!",
+      "pt": "Obrigado pela compreensão, a manutenção está concluída, já podem tacar jobs!",
+      "zhs": "重要维护已完成。非常感谢你们的配合，现在把想要提出的维护请求统统砸向我吧！",
+      "zht": "重要維護已完成。非常感謝妳們的配合，現在把想要提出的維護請求統統砸向我吧！"
+    }
+  },
+  {
+    "code": "5",
+    "day": 5,
+    "week": 1,
+    "seq": 5,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "16",
+    "subject": {
+      "en": "Crew logs",
+      "fr": "Journaux d'équipage",
+      "de": "Tagebücher",
+      "ru": "Журналы экипажа",
+      "jp": "船員日誌",
+      "ko": "승무원 일지",
+      "pt": "Registros da Tripulação",
+      "zhs": "船员日志",
+      "zht": "船員日誌"
+    }
+  },
+  {
+    "code": "5",
+    "day": 5,
+    "week": 1,
+    "seq": 5,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Marmalade",
+    "richestId": "15",
+    "subject": {
+      "en": "You really talked my ear off last night!",
+      "fr": "Tu m'as vraiment cassé les oreilles hier soir !",
+      "de": "Du hast mir gestern Abend wirklich das Ohr abgekaut!",
+      "ru": "Прошлым вечером ты меня насмерть заболтал!",
+      "jp": "昨夜よく喋ったな！",
+      "ko": "어젯밤 당신 수다를 들어주느라 귀에 딱지가 앉았어요!",
+      "pt": "Você fala pelos cotovelos!",
+      "zhs": "你昨晚真的话很多！",
+      "zht": "妳昨晚真的話很多！"
+    }
+  },
+  {
+    "code": "5.1",
+    "day": 5,
+    "week": 1,
+    "seq": 5.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "17",
+    "subject": {
+      "en": "A Reminder About Workplace Etiquette and Decorum",
+      "fr": "Un rappel sur les protocoles sur le lieu de travail",
+      "de": "Umgangsformen und Anstand am Arbeitsplatz",
+      "ru": "Напоминание: правила приличия и поведения в рабочем пространстве",
+      "jp": "仕事区域内の規定とマナーについて。",
+      "ko": "직장 예의에 대해 한 번 더 고지합니다",
+      "pt": "Lembrete sobre Etiqueta e Decoro nos locais de trabalho",
+      "zhs": "工作区规矩与礼节的提醒",
+      "zht": "工作區規矩與禮節的提醒"
+    }
+  },
+  {
+    "code": "5.2",
+    "day": 5,
+    "week": 1,
+    "seq": 5.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "18",
+    "subject": {
+      "en": "RE: [subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE:「主題」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "5 .3",
+    "day": 5,
+    "week": 1,
+    "seq": 5.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "12",
+    "subject": {
+      "en": "RE: Research Protocol Meeting Request",
+      "fr": "RE: Demande de réunion concernant le protocole de recherche",
+      "de": "AW: Antrag auf Abhalten eines Meetings zum Thema „Standards in der Forschungsarbeit“",
+      "ru": "Тема: Запрос на проведение встречи по протоколу исследований",
+      "jp": "RE：規則研究の会議届け",
+      "ko": "RE: 연구 규정 회의 요청",
+      "pt": "RE: Requisição de Reunião sobre os Protocolos de Pesquisa",
+      "zhs": "回复：调查协议会议申请",
+      "zht": "回復：調查協議會議申請"
+    }
+  },
+  {
+    "code": "5.3",
+    "day": 5,
+    "week": 1,
+    "seq": 5.3,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "19",
+    "subject": {
+      "en": "I'm worried about Sable",
+      "fr": "Je me fais du souci pour Sable",
+      "de": "Ich sorge mich um Zobel",
+      "ru": "Меня беспокоит Соболёк",
+      "jp": "セーブルのことを心配です",
+      "ko": "세이블이 걱정 돼요",
+      "pt": "Estou procupada com a Marta",
+      "zhs": "我很担心塞布尔",
+      "zht": "我很擔心塞布爾"
+    }
+  },
+  {
+    "code": "6.1",
+    "day": 6,
+    "week": 1,
+    "seq": 6.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "21",
+    "subject": {
+      "en": "FW: Mandatory Briefing on Research Protocol",
+      "fr": "FW: Réunion obligatoire sur le protocole de recherche",
+      "de": "WG: Obligatorische Besprechung zum Thema „Standards bei der Forschungsarbeit“",
+      "ru": "Копия:Обязательная встреча по протоколу исследований",
+      "jp": "FW:規則研究の強制会議について。",
+      "ko": "FW: 연구 규정에 대한 회의 (참석 의무)",
+      "pt": "FW: Briefing Obrigatório sobre os Protocolos de Pesquisa",
+      "zhs": "转发：关于调查协议的强制汇报会",
+      "zht": "轉發：關於調查協議的強制匯報會"
+    }
+  },
+  {
+    "code": "6.2",
+    "day": 6,
+    "week": 1,
+    "seq": 6.2,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine"
+    ],
+    "audience": [
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "22",
+    "subject": {
+      "en": "Updating the OS",
+      "fr": "Mise à jour du système d'exploitation",
+      "de": "Aktualisierung des Betriebssystems",
+      "ru": "Обновление ОС",
+      "jp": "操作システムのアップデートについて。",
+      "ko": "운영 체제 업데이트 중",
+      "pt": "Atualizando o SO",
+      "zhs": "更新操作系统",
+      "zht": "更新操作系統"
+    }
+  },
+  {
+    "code": "6.3",
+    "day": 6,
+    "week": 1,
+    "seq": 6.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "pistachio"
+    ],
+    "audience": [
+      "Canary",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "19",
+    "subject": {
+      "en": "Workspace Cleanliness",
+      "fr": "Propreté du lieu de travail",
+      "de": "Sauberhaltung von Arbeitsbereichen",
+      "ru": "Чистота на рабочем месте",
+      "jp": "仕事区域の清潔について。",
+      "ko": "근무지 청결",
+      "pt": "Limpeza do Espaço de Trabalho",
+      "zhs": "工作区清洁",
+      "zht": "工作區清潔"
+    }
+  },
+  {
+    "code": "6.5",
+    "day": 6,
+    "week": 1,
+    "seq": 6.5,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "23",
+    "subject": {
+      "en": "RE: A flattering email with an ulterior motive.",
+      "fr": "RE: Un e-mail flatteur avec une requête discrète.",
+      "de": "AW: Schmeichlerische E-Mail mit Hintergedanken",
+      "ru": "Тема: Хвалебное письмо с корыстной целью",
+      "jp": "RE:動機不明のお世辞メイルです。",
+      "ko": "RE: 속셈을 숨기고 있는 아첨 이메일",
+      "pt": "RE: Um e-mail lisojeador com uma motivação misteriosa",
+      "zhs": "回复：动机不明的奉承邮件。",
+      "zht": "回復：動機不明的奉承郵件。"
+    }
+  },
+  {
+    "code": "7",
+    "day": 7,
+    "week": 1,
+    "seq": 7,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "17",
+    "subject": {
+      "en": "RE: Do you have a grinder?",
+      "fr": "Tu as une meuleuse ?",
+      "de": "Hast du eine Schleifmaschine?",
+      "ru": "Нет ли у тебя шлифовального аппарата?",
+      "jp": "グライダーを持ってます？",
+      "ko": "혹시 그라인더 있어요?",
+      "pt": "RE: Você tem um triturador?",
+      "zhs": "你有研磨机吗？",
+      "zht": "妳有研磨機嗎？"
+    }
+  },
+  {
+    "code": "8.00",
+    "day": 8,
+    "week": 2,
+    "seq": 8,
+    "starter": "Swan",
+    "utterances": [
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "Swan",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "24",
+    "subject": {
+      "en": "Space Walk Confirmation",
+      "fr": "RE: Confirmation de la sortie dans l'espace",
+      "de": "AW: Genehmigung Außenbordeinsatz",
+      "ru": "Тема: Подтверждение выхода в космос",
+      "jp": "船外作業許可",
+      "ko": "우주 유영 확인",
+      "pt": "Aprovação para Caminhada Espacial",
+      "zhs": "舱外活动批准",
+      "zht": "艙外活動批準"
+    }
+  },
+  {
+    "code": "8.05",
+    "day": 8,
+    "week": 2,
+    "seq": 8.05,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "25",
+    "subject": {
+      "en": "RE: Space Walk Confirmation",
+      "fr": "RE: Confirmation de la sortie dans l'espace",
+      "de": "AW: Genehmigung Außenbordeinsatz",
+      "ru": "Тема: Подтверждение выхода в космос",
+      "jp": "RE:船外作業許可",
+      "ko": "RE: 우주 유영 확인",
+      "pt": "RE: Aprovação para Caminhada Espacial",
+      "zhs": "回复：舱外活动批准",
+      "zht": "回復：艙外活動批準"
+    }
+  },
+  {
+    "code": "8.1",
+    "day": 8,
+    "week": 2,
+    "seq": 8.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "26",
+    "subject": {
+      "en": "Has anyone seen Sable?",
+      "fr": "Vous avez vu Sable ?",
+      "de": "Hat jemand Zobel gesehen?",
+      "ru": "Кто-нибудь видел Соболька?",
+      "jp": "誰かセーブルのことを見なかった？",
+      "ko": "세이블 본 사람 있어요?",
+      "pt": "Alguém viu a Marta?",
+      "zhs": "有人见到过塞布尔吗？",
+      "zht": "有人見到過塞布爾嗎？"
+    }
+  },
+  {
+    "code": "8.20",
+    "day": 8,
+    "week": 2,
+    "seq": 8.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "pistachio"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "27",
+    "subject": {
+      "en": "Panic over, I've found Sable",
+      "fr": "Tout le monde peut se détendre, j'ai trouvé Sable",
+      "de": "Kein Grund mehr zur Panik, ich habe Zobel gefunden",
+      "ru": "Отставить панику, Соболёк нашлась",
+      "jp": "パニック終了、セーブルを見つけた。",
+      "ko": "세이블을 찾았으니 안심해요",
+      "pt": "Nada de pânico, achei a Marta",
+      "zhs": "恐慌结束，我找到塞布尔了",
+      "zht": "恐慌結束，我找到塞布爾了"
+    }
+  },
+  {
+    "code": "8.3",
+    "day": 8,
+    "week": 2,
+    "seq": 8.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "22",
+    "subject": {
+      "en": "Research Commencement",
+      "fr": "Début des recherches",
+      "de": "Beginn der Forschungsarbeiten",
+      "ru": "Начало исследований",
+      "jp": "調査開始",
+      "ko": "연구 개시",
+      "pt": "Início das Pesquisas",
+      "zhs": "调查开始",
+      "zht": "調查開始"
+    }
+  },
+  {
+    "code": "9.0",
+    "day": 9,
+    "week": 2,
+    "seq": 9,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "aubergine",
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "28",
+    "subject": {
+      "en": "RE: Orbital Decay",
+      "fr": "RE: Décroissance orbitale",
+      "de": "AW: Zerfallender Orbit",
+      "ru": "Тема: Снижение орбиты",
+      "jp": "RE:軌道減衰について。",
+      "ko": "RE: 궤도 감쇠",
+      "pt": "RE: Erro de Órbita",
+      "zhs": "回复：轨道衰减",
+      "zht": "回復：軌道衰減"
+    }
+  },
+  {
+    "code": "9.1",
+    "day": 9,
+    "week": 2,
+    "seq": 9.1,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "16",
+    "subject": {
+      "en": "Games Night - Let's hope you didn't leave your A Game back at HQ.",
+      "fr": "Soirée jeux – c'est l'heure de sortir le grand jeu.",
+      "de": "Spieleabend! Hoffentlich habt ihr eure Topform nicht in der Zentrale liegen lassen!",
+      "ru": "Ночь игр — покажи высший класс на краю вселенной!",
+      "jp": "ゲームナイトー君の得意ゲーム、本部に残っていないことを望みます",
+      "ko": "게임의 밤 - 다들 어디 실력 좀 보자고요.",
+      "pt": "Noite de Jogos - Espero que você não tenha largado seu Jogo no QG.",
+      "zhs": "游戏之夜 - 希望大家没有将自己最擅长的游戏留在总部。",
+      "zht": "遊戲之夜 - 希望大家沒有將自己最擅長的遊戲留在總部。"
+    }
+  },
+  {
+    "code": "9.1",
+    "day": 9,
+    "week": 2,
+    "seq": 9.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "22",
+    "subject": {
+      "en": "I need your assistance this afternoon.",
+      "fr": "J'ai besoin de ton aide cet après-midi.",
+      "de": "Ich brauche heute Nachmittag deine Hilfe.",
+      "ru": "Вечером мне понадобится твоя помощь.",
+      "jp": "今日午後、君の協力が必要です。",
+      "ko": "오늘 오후에 당신 도움이 필요해요.",
+      "pt": "Preciso de sua ajuda hoje à tarde.",
+      "zhs": "今天下午我需要你的帮助。",
+      "zht": "今天下午我需要妳的幫助。"
+    }
+  },
+  {
+    "code": "9.2",
+    "day": 9,
+    "week": 2,
+    "seq": 9.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "29",
+    "subject": {
+      "en": "GAMES NIGHT",
+      "fr": "SOIRÉE JEUX",
+      "de": "SPIELEABEND",
+      "ru": "НОЧЬ ИГР",
+      "jp": "ゲームナイト",
+      "ko": "게임의 밤",
+      "pt": "NOITE DE JOGOS",
+      "zhs": "游戏之夜",
+      "zht": "遊戲之夜"
+    }
+  },
+  {
+    "code": "9.5",
+    "day": 9,
+    "week": 2,
+    "seq": 9.5,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "17",
+    "subject": {
+      "en": "Personnel Relations Assistance",
+      "fr": "Aide avec les relations personnelles",
+      "de": "Hilfe mit Beziehungen zu anderen Besatzungsmitgliedern",
+      "ru": "Помощь со взаимоотношениями в коллективе",
+      "jp": "人事関係の協力について。",
+      "ko": "승무원 관계",
+      "pt": "Assistência em Problemas Pessoais",
+      "zhs": "人事关系协助",
+      "zht": "人事關系協助"
+    }
+  },
+  {
+    "code": "10",
+    "day": 10,
+    "week": 2,
+    "seq": 10,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "18",
+    "subject": {
+      "en": "RE: Cameras",
+      "fr": "RE: Caméras",
+      "de": "AW: Kameras",
+      "ru": "Тема: Камеры",
+      "jp": "RE:カメラについて。",
+      "ko": "RE: 카메라",
+      "pt": "RE: Câmeras",
+      "zhs": "回复：摄像头",
+      "zht": "回復：攝像頭"
+    }
+  },
+  {
+    "code": "10",
+    "day": 10,
+    "week": 2,
+    "seq": 10,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Marmalade",
+    "richestId": "29",
+    "subject": {
+      "en": "You're such a good listener.",
+      "fr": "Tu sais vraiment écouter.",
+      "de": "An eine wirklich gute Zuhörerin.",
+      "ru": "Ты замечательно умеешь слушать.",
+      "jp": "君は完璧な聞き役だ。",
+      "ko": "제 수다 들어줘서 고마워요.",
+      "pt": "Você é um ótimo ouvinte.",
+      "zhs": "你是个很好的倾听者。",
+      "zht": "妳是個很好的傾聽者。"
+    }
+  },
+  {
+    "code": "10.0",
+    "day": 10,
+    "week": 2,
+    "seq": 10,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "30",
+    "subject": {
+      "en": "Want to hang out later?",
+      "fr": "On se retrouve plus tard ?",
+      "de": "Wollen wir später zusammen abhängen?",
+      "ru": "Как насчёт встретиться вечером?",
+      "jp": "一緒に遊ぶ？",
+      "ko": "있다가 같이 놀래요?",
+      "pt": "Quer sair mais tarde?",
+      "zhs": "晚点出去逛逛吗？",
+      "zht": "晚點出去逛逛嗎？"
+    }
+  },
+  {
+    "code": "10.5",
+    "day": 10,
+    "week": 2,
+    "seq": 10.5,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "19",
+    "subject": {
+      "en": "I can't continue with this debt looming over my head. We'll have breakfast tomorrow.",
+      "fr": "Cette dette n'est plus supportable. Petit-déjeuner demain ensemble.",
+      "de": "Diese Schuld ist unerträglich. Morgen frühstücken wir zusammen.",
+      "ru": "Надоело, что на мне висит этот долг. Позавтракаем завтра же.",
+      "jp": "借りを返さなくちゃ。明日一緒に朝飯をしましょうか？",
+      "ko": "이렇게 빚을 지고는 더 이상 살아갈 수가 없어요. 내일 아침 식사 같이 하죠.",
+      "pt": "Eu não aguento mais ficar te devendo um favor. Vamos tomar café juntos amanhã.",
+      "zhs": "你的人情我必须要还。我们明天一起吃个早饭吧。",
+      "zht": "妳的人情我必須要還。我們明天壹起吃個早飯吧。"
+    }
+  },
+  {
+    "code": "11.8",
+    "day": 11,
+    "week": 2,
+    "seq": 11.8,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "20",
+    "subject": {
+      "en": "I'm a little nervous about the space walk.",
+      "fr": "Je suis un peu nerveux à propos de cette sortie dans l'espace.",
+      "de": "Ein bisschen nervös wegen dem Raumspaziergang",
+      "ru": "Немного нервничаю из-за выхода в космос",
+      "jp": "船外作業に緊張してる。",
+      "ko": "우주 유영 때문에 좀 불안해요.",
+      "pt": "Eu tô um pouco nervoso com a Caminhada Espacial",
+      "zhs": "我对舱外活动有些紧张。",
+      "zht": "我對艙外活動有些緊張。"
+    }
+  },
+  {
+    "code": "12.00",
+    "day": 12,
+    "week": 2,
+    "seq": 12,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "31",
+    "subject": {
+      "en": "RE: Tonight's the night! Get your game on!",
+      "fr": "RE: Ce soir, c'est la grande soirée ! Sortez le grand jeu !",
+      "de": "AW: Heute Abend ist es soweit! Macht euch bereit!",
+      "ru": "Тема: Эта ночь уже сегодня! Давайте играть!",
+      "jp": "RE：今夜はゲームナイトです！さあ、いざ勝負！",
+      "ko": "RE: 오늘이 바로 그 날입니다! 게임할 준비하세요!",
+      "pt": "RE: SABADOU! Vamos jogar!",
+      "zhs": "回复：今晚就是游戏之夜！来决一胜负吧！",
+      "zht": "回復：今晚就是遊戲之夜！來決壹勝負吧！"
+    }
+  },
+  {
+    "code": "13.1",
+    "day": 13,
+    "week": 2,
+    "seq": 13.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "32",
+    "subject": {
+      "en": "How's your head?",
+      "fr": "Pas trop mal à la tête ?",
+      "de": "Wie geht‘s deinem Kopf?",
+      "ru": "Как твоя голова?",
+      "jp": "頭の調子はどうですか？",
+      "ko": "머리는 좀 어때요?",
+      "pt": "Como tá a ressaca?",
+      "zhs": "你的头怎么样了？",
+      "zht": "妳的頭怎麽樣了？"
+    }
+  },
+  {
+    "code": "13.35",
+    "day": 13,
+    "week": 2,
+    "seq": 13.35,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "33",
+    "subject": {
+      "en": "Re: I'm ready when you are.",
+      "fr": "RE: Je suis prête.",
+      "de": "AW: Bereit, wenn du es bist.",
+      "ru": "Тема: Я готова, ты где?",
+      "jp": "RE：準備万端です。",
+      "ko": "Re: 전 준비 끝났어요.",
+      "pt": "RE: Só falta você.",
+      "zhs": "回复：我已准备就绪。",
+      "zht": "回復：我已準備就緒。"
+    }
+  },
+  {
+    "code": "13.80",
+    "day": 13,
+    "week": 2,
+    "seq": 13.8,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "34",
+    "subject": {
+      "en": "Are you alright?",
+      "fr": "Ça va ?",
+      "de": "Alles in Ordnung?",
+      "ru": "С тобой всё в порядке?",
+      "jp": "大丈夫ですか？",
+      "ko": "괜찮아요?",
+      "pt": "Você tá bem?",
+      "zhs": "你没事吧？",
+      "zht": "妳沒事吧？"
+    }
+  },
+  {
+    "code": "13.90",
+    "day": 13,
+    "week": 2,
+    "seq": 13.9,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "35",
+    "subject": {
+      "en": "Marmalade is going to be fine",
+      "fr": "Marmalade va s'en remettre",
+      "de": "Mandarine ist bald wieder auf dem Damm",
+      "ru": "С Джемом всё будет в порядке",
+      "jp": "ママレードさんならきっと大丈夫です。",
+      "ko": "마멀레이드는 괜찮을 거예요.",
+      "pt": "Marmelada vai ficar bem",
+      "zhs": "玛姆雷德会没事的",
+      "zht": "瑪姆雷德會沒事的"
+    }
+  },
+  {
+    "code": "13.95",
+    "day": 13,
+    "week": 2,
+    "seq": 13.95,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper"
+    ],
+    "audience": [
+      "Canary",
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "36",
+    "subject": {
+      "en": "Space Walk Report",
+      "fr": "Rapport de la sortie dans l'espace",
+      "de": "Bericht über Außenbordeinsatz",
+      "ru": "Отчёт о выходе в открытый космос",
+      "jp": "船外作業の報告について。",
+      "ko": "우주 유영 보고",
+      "pt": "Relatório da Caminhada Espacial",
+      "zhs": "舱外活动报告",
+      "zht": "艙外活動報告"
+    }
+  },
+  {
+    "code": "14.00",
+    "day": 14,
+    "week": 2,
+    "seq": 14,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "marmalade"
+    ],
+    "audience": [
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "29",
+    "subject": {
+      "en": "RE: Hang in there!",
+      "fr": "RE: Tiens bon !",
+      "de": "AW: Tapfer bleiben!",
+      "ru": "Тема: Держись там!",
+      "jp": "RE: しっかり！",
+      "ko": "RE: 힘 내요!",
+      "pt": "RE: Segura as pontas!",
+      "zhs": "回复：坚持住！",
+      "zht": "回復：堅持住！"
+    }
+  },
+  {
+    "code": "14.00",
+    "day": 14,
+    "week": 2,
+    "seq": 14,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "26",
+    "subject": {
+      "en": "RE: [subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "14.1",
+    "day": 14,
+    "week": 2,
+    "seq": 14.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "37",
+    "subject": {
+      "en": "Thankyou",
+      "fr": "Merci",
+      "de": "Danke dir",
+      "ru": "Спасибо",
+      "jp": "ありがとうございます。",
+      "ko": "고마워요",
+      "pt": "Obrigado",
+      "zhs": "感谢",
+      "zht": "感謝"
+    }
+  },
+  {
+    "code": "14.2",
+    "day": 14,
+    "week": 2,
+    "seq": 14.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "38",
+    "subject": {
+      "en": "A Sunday Roast... On Monday",
+      "fr": "Un rôti du dimanche... un lundi",
+      "de": "Ein Sonntagsbraten ... am Montag",
+      "ru": "Воскресное жаркое... в понедельник",
+      "jp": "日曜日バーベキュー…もう月曜日ですけど。",
+      "ko": "선데이 로스트...? 먼데이 로스트!",
+      "pt": "Um assado dominical... Numa segunda",
+      "zhs": "周日烧烤大餐……虽然是周一",
+      "zht": "周日燒烤大餐……雖然是周壹"
+    }
+  },
+  {
+    "code": "15.1",
+    "day": 15,
+    "week": 3,
+    "seq": 15.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio"
+    ],
+    "audience": [
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "22",
+    "subject": {
+      "en": "I've got something for you.",
+      "fr": "J'ai quelque chose pour toi.",
+      "de": "Ich habe etwas für dich",
+      "ru": "У меня для тебя кое-что есть.",
+      "jp": "いいものを用意しました！",
+      "ko": "주고 싶은 것이 있어요.",
+      "pt": "Tenho um presente pra você",
+      "zhs": "我有一些东西要给你。",
+      "zht": "我有壹些東西要給妳。"
+    }
+  },
+  {
+    "code": "15.2",
+    "day": 15,
+    "week": 3,
+    "seq": 15.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "23",
+    "subject": {
+      "en": "You continue to flex your culinary muscles.",
+      "fr": "Tu continues tes prouesses culinaires.",
+      "de": " Du hast wieder deine kulinarischen Muskeln spielen lassen",
+      "ru": "Ты продолжаешь демонстрировать свои кулинарные таланты",
+      "jp": "料理の腕前をまた拝見させた！",
+      "ko": "계속 자기 요리 실력을 과시하는군요.",
+      "pt": "Continue exibindo seus dotes culinários.",
+      "zhs": "你又一次展现了你的厨艺。",
+      "zht": "妳又壹次展現了妳的廚藝。"
+    }
+  },
+  {
+    "code": "16",
+    "day": 16,
+    "week": 3,
+    "seq": 16,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "24",
+    "subject": {
+      "en": "RE: Exercise Review",
+      "fr": "RE: Revue fitness",
+      "de": "AW: Evaluierung deiner Trainingsdaten",
+      "ru": "Тема: Насчёт тренировок",
+      "jp": "RE：鍛錬計画の検査",
+      "ko": "RE: 운동 검토",
+      "pt": "RE: Exercise Review",
+      "zhs": "回复：锻炼检查",
+      "zht": "回復：鍛煉檢查"
+    }
+  },
+  {
+    "code": "17.1",
+    "day": 17,
+    "week": 3,
+    "seq": 17.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "25",
+    "subject": {
+      "en": "Surprise Party!",
+      "fr": "Fête-surprise !",
+      "de": "Überraschungsparty!",
+      "ru": "Вечеринка-сюрприз!",
+      "jp": "サプライズパーティー！",
+      "ko": "깜짝 파티!",
+      "pt": "Festa Surpresa!",
+      "zhs": "惊喜派对！",
+      "zht": "驚喜派對！"
+    }
+  },
+  {
+    "code": "17.2",
+    "day": 17,
+    "week": 3,
+    "seq": 17.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "juniper",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "39",
+    "subject": {
+      "en": "A surprise birthday party for Marmalade.",
+      "fr": "Une fête d'anniversaire surprise pour Marmalade.",
+      "de": "Überraschungsparty für Mandarine an seinem Geburtstag",
+      "ru": "Вечеринка-сюрприз по случаю дня рождения Джема",
+      "jp": "ママレードためのサプライスお誕生日パーティー",
+      "ko": "마멀레이드를 위한 깜짝 파티.",
+      "pt": "Uma festa surpresa para o Marmelada",
+      "zhs": "为玛姆雷德准备的惊喜生日派对。",
+      "zht": "為瑪姆雷德準備的驚喜生日派對。"
+    }
+  },
+  {
+    "code": "17.2",
+    "day": 17,
+    "week": 3,
+    "seq": 17.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "juniper",
+      "canary"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "25",
+    "subject": {
+      "en": " A suprise birthday party for Marmalade.",
+      "fr": "Une fête d'anniversaire surprise pour Marmalade.",
+      "de": "Überraschungsparty für Mandarine an seinem Geburtstag",
+      "ru": "Вечеринка-сюрприз по случаю дня рождения Джема",
+      "jp": "ママレードためのサプライスお誕生日パーティー",
+      "ko": "마멀레이드를 위한 깜짝 파티.",
+      "pt": "Uma festa surpresa para o Marmelada",
+      "zhs": "为玛姆雷德准备的惊喜生日派对。",
+      "zht": "為瑪姆雷德準備的驚喜生日派對。"
+    }
+  },
+  {
+    "code": "18",
+    "day": 18,
+    "week": 3,
+    "seq": 18,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "27",
+    "subject": {
+      "en": "The bunting is DONE",
+      "fr": "La banderole est PRÊTE",
+      "de": "Die Wimpelgirlande ist FERTIG",
+      "ru": "Флаги ГОТОВЫ",
+      "jp": "旗、準備完了！",
+      "ko": "장식 깃발은 다 만들었어요.",
+      "pt": "As bandeirolas estão PRONTAS",
+      "zhs": "彩旗制作完成",
+      "zht": "彩旗制作完成"
+    }
+  },
+  {
+    "code": "18",
+    "day": 18,
+    "week": 3,
+    "seq": 18,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "26",
+    "subject": {
+      "en": "RE: I could use your help.",
+      "fr": "Re: J'ai besoin de toi.",
+      "de": "AW: Ich könnte deine Hilfe gebrauchen.",
+      "ru": "Тема: Помощь не помешает",
+      "jp": "RE：協力が必要です。",
+      "ko": "RE: 당신 도움이 필요해요.",
+      "pt": "RE: Eu preciso de uma mãozinha aqui",
+      "zhs": "回复：我需要你的帮助。",
+      "zht": "回復：我需要妳的幫助。"
+    }
+  },
+  {
+    "code": "19.1",
+    "day": 19,
+    "week": 3,
+    "seq": 19.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "marmalade"
+    ],
+    "audience": [
+      "Canary",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "27",
+    "subject": {
+      "en": "RE: Urgent Maintenance: Code 4.",
+      "fr": "RE: Maintenance urgente : Code 4.",
+      "de": "AW: Dringende Wartungsanfrage, Prioritätsstufe 4",
+      "ru": "Тема: Срочное техобслуживание: код 4",
+      "jp": "RE: 緊急メンテナンス：コード４",
+      "ko": "RE: 긴급 유지 보수: 코드 4.",
+      "pt": "RE: Manutenção Urgente: Nível 4",
+      "zhs": "回复：紧急维护：代码 4 级。",
+      "zht": "回復：緊急維護：代碼 4 級。"
+    }
+  },
+  {
+    "code": "19.2",
+    "day": 19,
+    "week": 3,
+    "seq": 19.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "pistachio"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "40",
+    "subject": {
+      "en": "Party Preparations",
+      "fr": "Préparatifs de fête",
+      "de": "Partyvorbereitungen",
+      "ru": "Подготовка к вечеринке",
+      "jp": "パーティーの準備について。",
+      "ko": "파티 준비",
+      "pt": "Preparativos da Festa",
+      "zhs": "派对准备",
+      "zht": "派對準備"
+    }
+  },
+  {
+    "code": "19.5",
+    "day": 19,
+    "week": 3,
+    "seq": 19.5,
+    "starter": "Swan",
+    "utterances": [
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "Swan",
+      "canary"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "29",
+    "subject": {
+      "en": "Initial analysis of Arnold-475M",
+      "fr": "Analyse initiale d'Arnold-475M",
+      "de": "Erste Analyse von Arnold-475M",
+      "ru": "Первичный анализ Арнольда-475М",
+      "jp": "アルノルドー４７５Ｍ惑星の初歩的な分析について。",
+      "ko": "아놀드-475M 초기 분석",
+      "pt": "Análises iniciais do Arnold-475M",
+      "zhs": "阿诺德-475M 星初步分析",
+      "zht": "阿諾德-475M 星初步分析"
+    }
+  },
+  {
+    "code": "19.7",
+    "day": 19,
+    "week": 3,
+    "seq": 19.7,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "41",
+    "subject": {
+      "en": "Get Ready",
+      "fr": "Préparez-vous",
+      "de": "Macht euch bereit",
+      "ru": "Готовьтесь",
+      "jp": "準備をしてください。",
+      "ko": "준비해요",
+      "pt": "Todos em seus lugares!",
+      "zhs": "做好准备",
+      "zht": "做好準備"
+    }
+  },
+  {
+    "code": "19.9",
+    "day": 19,
+    "week": 3,
+    "seq": 19.9,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "42",
+    "subject": {
+      "en": "I just wanted to say thanks.",
+      "fr": "Je voulais juste vous remercier.",
+      "de": "Ich wollte mich nur bedanken",
+      "ru": "Просто хотел поблагодарить",
+      "jp": "お礼を言いたいだけ。",
+      "ko": "감사 인사를 하고 싶어요.",
+      "pt": "Só queria dizer obrigado.",
+      "zhs": "我只是想说声：谢谢。",
+      "zht": "我只是想說聲：謝謝。"
+    }
+  },
+  {
+    "code": "20.1",
+    "day": 20,
+    "week": 3,
+    "seq": 20.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "31",
+    "subject": {
+      "en": "I'm still worried about Sable",
+      "fr": "Je me fais toujours du souci pour Sable",
+      "de": "Ich mache mir immer noch Sorgen um Zobel",
+      "ru": "Я всё ещё тревожусь о Собольке",
+      "jp": "セーブルのことやはり心配です。",
+      "ko": "아직도 세이블이 걱정 돼요",
+      "pt": "Eu ainda tô preocupada com a Marta",
+      "zhs": "我依然很担心塞布尔",
+      "zht": "我依然很擔心塞布爾"
+    }
+  },
+  {
+    "code": "20.2",
+    "day": 20,
+    "week": 3,
+    "seq": 20.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "32",
+    "subject": {
+      "en": "RE: I require your expertise.",
+      "fr": "RE: J'ai besoin de ton expertise.",
+      "de": "AW: Dein Fachwissen wird benötigt",
+      "ru": "Тема: Нужны твои знания",
+      "jp": "RE：協力が必要です。",
+      "ko": "RE: 당신의 전문 지식이 필요해요.",
+      "pt": "RE: Preciso do seu cérebro emprestado",
+      "zhs": "回复：我需要你的帮助。",
+      "zht": "回復：我需要妳的幫助。"
+    }
+  },
+  {
+    "code": "20.3",
+    "day": 20,
+    "week": 3,
+    "seq": 20.3,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "pistachio"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "33",
+    "subject": {
+      "en": "RE: We'll scan Sable this evening.",
+      "fr": "RE: Nous ferons un scanner de Sable ce soir.",
+      "de": "AW: Wir scannen Zobel heute Abend",
+      "ru": "Тема: Сегодня вечером сканируем Соболька",
+      "jp": "RE：今夜、セーブルのスキャンをします。",
+      "ko": "RE: 오늘 오후에 세이블을 스캔할 거예요.",
+      "pt": "RE: Vamos examinar a Marta esta noite.",
+      "zhs": "回复：我们将在今晚对塞布尔进行扫描检查。",
+      "zht": "回復：我們將在今晚對塞布爾進行掃描檢查。"
+    }
+  },
+  {
+    "code": "21.0",
+    "day": 21,
+    "week": 3,
+    "seq": 21,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "pistachio"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "43",
+    "subject": {
+      "en": "An update on Sable",
+      "fr": "Une mise à jour concernant Sable",
+      "de": "Neuigkeiten über Zobel",
+      "ru": "Новости о Собольке",
+      "jp": "セーブルからのアップデート",
+      "ko": "세이블에 대해 새 소식",
+      "pt": "Sobre o estado da Marta",
+      "zhs": "塞布尔的情况更新",
+      "zht": "塞布爾的情況更新"
+    }
+  },
+  {
+    "code": "21.2",
+    "day": 21,
+    "week": 3,
+    "seq": 21.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "44",
+    "subject": {
+      "en": "Are you seeing this",
+      "fr": "Tu vois ça",
+      "de": "Hast du das gesehen?",
+      "ru": "Ты это видишь?",
+      "jp": "あれ見た？！",
+      "ko": "믿기지가 않아요",
+      "pt": "Cê tá entendendo?",
+      "zhs": "你看到了吗",
+      "zht": "妳看到了嗎"
+    }
+  },
+  {
+    "code": "21.2",
+    "day": 21,
+    "week": 3,
+    "seq": 21.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "32",
+    "subject": {
+      "en": "RE: Ship Pet Status",
+      "fr": "RE: État de l'animal de compagnie du vaisseau",
+      "de": "AW: Status des Haustiers an Bord",
+      "ru": "Тема: Статус бортового кота",
+      "jp": "RE：船内のペットについては。",
+      "ko": "RE: 선내 애완동물 현황",
+      "pt": "RE: Status da Mascote da Nave",
+      "zhs": "回复：飞船宠物状况",
+      "zht": "回復：飛船寵物狀況"
+    }
+  },
+  {
+    "code": "22.1",
+    "day": 22,
+    "week": 4,
+    "seq": 22.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "45",
+    "subject": {
+      "en": "Lantern-2 [Week 1] Update Summary",
+      "fr": "Lanterne-2 [Semaine 1] Résumé de la mise à jour",
+      "de": "Laterne-2 [Woche 1] Zusammenfassung der Neuigkeiten",
+      "ru": "«Фонарь-2» [неделя 1]: краткие новости",
+      "jp": "ランタン二号「第一週」概要アップデート",
+      "ko": "랜턴-2 [1 주차] 최신 현황 요약",
+      "pt": "Lanterna-2 [SEMANA 1] Sumário de Atualizações",
+      "zhs": "明灯 2 号[第一周]更新概述",
+      "zht": "明燈 2 號[第壹周]更新概述"
+    }
+  },
+  {
+    "code": "22.1",
+    "day": 22,
+    "week": 4,
+    "seq": 22.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "35",
+    "subject": {
+      "en": "Probe Briefing",
+      "fr": "Instructions concernant la sonde",
+      "de": "Besprechung zur Sondenmission",
+      "ru": "Брифинг по зонду",
+      "jp": "探知機に関する会議",
+      "ko": "무인 탐사선 지시 사항",
+      "pt": "Preparação da Sonda",
+      "zhs": "探测器简会",
+      "zht": "探測器簡會"
+    }
+  },
+  {
+    "code": "22.2",
+    "day": 22,
+    "week": 4,
+    "seq": 22.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "46",
+    "subject": {
+      "en": "Lantern-2 Mission Role",
+      "fr": "Rôle dans la mission Lanterne-2",
+      "de": "Rolle bei der Laterne-2-Mission",
+      "ru": "«Фонарь-2»: обязанности участников миссии",
+      "jp": "ランタン二号任務の役割",
+      "ko": "랜턴-2 임무 역할",
+      "pt": "Função na Missão Lanterna-2",
+      "zhs": "明灯 2 号任务职责",
+      "zht": "明燈 2 號任務職責"
+    }
+  },
+  {
+    "code": "22.3",
+    "day": 22,
+    "week": 4,
+    "seq": 22.3,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "47",
+    "subject": {
+      "en": "This is going to be fun.",
+      "fr": "On va s'amuser.",
+      "de": "Das wird bestimmt lustig",
+      "ru": "Будет весело.",
+      "jp": "面白くなってきた",
+      "ko": "재밌을 것 같네요.",
+      "pt": "Isso vai ser divertido.",
+      "zhs": "这一定会非常有趣。",
+      "zht": "這壹定會非常有趣。"
+    }
+  },
+  {
+    "code": "23",
+    "day": 23,
+    "week": 4,
+    "seq": 23,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "vermillion"
+    ],
+    "audience": [
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "36",
+    "subject": {
+      "en": "I guess I like music now",
+      "fr": "Je crois que j'aime la musique maintenant",
+      "de": "Sieht aus, als wäre ich jetzt ein Musikfan",
+      "ru": "Думаю, теперь мне нравится музыка",
+      "jp": "音楽を好きになるかも。",
+      "ko": "갑자기 음악에 꽂혀버렸나봐요",
+      "pt": "Acho que gosto de música agora",
+      "zhs": "我想我喜欢上音乐了",
+      "zht": "我想我喜歡上音樂了"
+    }
+  },
+  {
+    "code": "23",
+    "day": 23,
+    "week": 4,
+    "seq": 23,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "37",
+    "subject": {
+      "en": "Canary said you offered your assistance?",
+      "fr": "Canary dit que tu as proposé de nous aider ?",
+      "de": "Kanarie meinte, du würdest uns helfen?",
+      "ru": "Канарейка говорила, ты предлагаешь помощь?",
+      "jp": "カナリから聞いた、助けてくれる？",
+      "ko": "카나리 말로는 당신이 돕겠다고 했다면서요?",
+      "pt": "Canário disse que você ofereceu ajuda",
+      "zhs": "卡娜莉说你提供了帮助？",
+      "zht": "卡娜莉說妳提供了幫助？"
+    }
+  },
+  {
+    "code": "23",
+    "day": 23,
+    "week": 4,
+    "seq": 23,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "39",
+    "subject": {
+      "en": "RE: I guess I like music now.",
+      "fr": "RE: Je crois que j'aime la musique maintenant",
+      "de": "AW: Sieht aus, als wäre ich jetzt ein Musikfan",
+      "ru": "Тема: Думаю, теперь мне нравится музыка",
+      "jp": "RE: 音楽を好きになるかも。",
+      "ko": "RE: 갑자기 음악에 꽂혀버렸나봐요",
+      "pt": "RE: Acho que gosto de música agora",
+      "zhs": "回复：我想我喜欢上音乐了",
+      "zht": "回復：我想我喜歡上音樂了"
+    }
+  },
+  {
+    "code": "23.1",
+    "day": 23,
+    "week": 4,
+    "seq": 23.1,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "38",
+    "subject": {
+      "en": "RE: Workshop Workspace",
+      "fr": "RE: Espace de travail de l'atelier",
+      "de": "AW: Arbeitsbereich in der Werkstatt",
+      "ru": "Тема: Место в мастерской",
+      "jp": "RE: 工房区域の貸出について",
+      "ko": "작업실 작업공간",
+      "pt": "RE: Espaço de Trabalho no Laboratório",
+      "zhs": "回复：工坊工作区",
+      "zht": "回復：工坊工作區"
+    }
+  },
+  {
+    "code": "23.2",
+    "day": 23,
+    "week": 4,
+    "seq": 23.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "48",
+    "subject": {
+      "en": "Can I show you something?",
+      "fr": "Je peux te montrer quelque chose ?",
+      "de": "Kann ich dir etwas zeigen?",
+      "ru": "Могу я кое-что тебе показать?",
+      "jp": "ちょっと見せたいものがあって",
+      "ko": "보여줄 것이 있어요.",
+      "pt": "Posso te mostrar uma coisa?",
+      "zhs": "我能给你看样东西吗？",
+      "zht": "我能給妳看樣東西嗎？"
+    }
+  },
+  {
+    "code": "23.3",
+    "day": 23,
+    "week": 4,
+    "seq": 23.3,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "49",
+    "subject": {
+      "en": "Some medication for you.",
+      "fr": "J'ai des médicaments pour toi.",
+      "de": "Medikamente für dich",
+      "ru": "Лекарства для тебя.",
+      "jp": "薬を用意したよ。",
+      "ko": "줄 약이 있어요.",
+      "pt": "Alguns medicamentos para você",
+      "zhs": "为你准备的一些药物。",
+      "zht": "為妳準備的壹些藥物。"
+    }
+  },
+  {
+    "code": "24.1",
+    "day": 24,
+    "week": 4,
+    "seq": 24.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "45",
+    "subject": {
+      "en": "RE: Lantern-2 Landing Site",
+      "fr": "RE: Site d'atterrissage de Lanterne-2",
+      "de": "AW: Landestelle für Laterne-2",
+      "ru": "Тема: «Фонарь-2»: точка приземления",
+      "jp": "RE: ランタン二号の着陸地点について。",
+      "ko": "RE: 랜턴-2 착륙 지점",
+      "pt": "RE: Local de Aterrissagem da Lanterna-2",
+      "zhs": "回复：明灯 2 号着陆地点",
+      "zht": "回復：明燈 2 號著陸地點"
+    }
+  },
+  {
+    "code": "24.2",
+    "day": 24,
+    "week": 4,
+    "seq": 24.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "50",
+    "subject": {
+      "en": "Mission Authorization",
+      "fr": "Autorisation de mission",
+      "de": "Auftrag genehmigt",
+      "ru": "Санкционирование миссии",
+      "jp": "任務許可",
+      "ko": "임무 인증",
+      "pt": "Autorização da Missão",
+      "zhs": "任务授权",
+      "zht": "任務授權"
+    }
+  },
+  {
+    "code": "25.1",
+    "day": 25,
+    "week": 4,
+    "seq": 25.1,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "51",
+    "subject": {
+      "en": "We now have 5 cats.",
+      "fr": "Nous avons maintenant 5 chats.",
+      "de": "Wir haben jetzt 5 Katzen.",
+      "ru": "Теперь у нас пять кошек.",
+      "jp": "これから、五匹の猫がありました！",
+      "ko": "이제 고양이가 다섯 마리네요.",
+      "pt": "Agora temos 5 gatos.",
+      "zhs": "现在我们有五只猫了。",
+      "zht": "現在我們有五只貓了。"
+    }
+  },
+  {
+    "code": "25.2",
+    "day": 25,
+    "week": 4,
+    "seq": 25.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "52",
+    "subject": {
+      "en": "RE: Cats",
+      "fr": "RE: Chats",
+      "de": "AW: Katzen",
+      "ru": "Тема: Кошки",
+      "jp": "RE：猫ちゃん",
+      "ko": "RE: 고양이들",
+      "pt": "RE: Gatos",
+      "zhs": "回复：猫",
+      "zht": "回復：貓"
+    }
+  },
+  {
+    "code": "26.1",
+    "day": 26,
+    "week": 4,
+    "seq": 26.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "53",
+    "subject": {
+      "en": "New Kittens",
+      "fr": "Nouveaux chatons",
+      "de": "Neue Katzenjunge",
+      "ru": "Новые котята",
+      "jp": "猫の赤ちゃんについて。",
+      "ko": "새 고양이들",
+      "pt": "Gatinhos Novos",
+      "zhs": "猫咪宝宝",
+      "zht": "貓咪寶寶"
+    }
+  },
+  {
+    "code": "26.2",
+    "day": 26,
+    "week": 4,
+    "seq": 26.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "41",
+    "subject": {
+      "en": "Games Night!",
+      "fr": "Soirée jeux !",
+      "de": "Spieleabend!",
+      "ru": "Ночь игр!",
+      "jp": "ゲームナイト！",
+      "ko": "게임의 밤!",
+      "pt": "Noite de Jogos!",
+      "zhs": "游戏之夜！",
+      "zht": "遊戲之夜！"
+    }
+  },
+  {
+    "code": "26.3",
+    "day": 26,
+    "week": 4,
+    "seq": 26.3,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "42",
+    "subject": {
+      "en": "Don't suppose I could borrow some vinyl?",
+      "fr": "Est-ce que je peux emprunter des vinyles ?",
+      "de": "Könnte ich mir vielleicht ein paar Platten ausleihen?",
+      "ru": "Нельзя ли одолжить несколько пластинок?",
+      "jp": "ビニールレコードを借りた方がいいかも？",
+      "ko": "음반 좀 빌릴 수 있을까요?",
+      "pt": "Posso pegar alguns dos seus discos emprestados?",
+      "zhs": "我是不是应该借几张黑胶唱片？",
+      "zht": "我是不是應該借幾張黑膠唱片？"
+    }
+  },
+  {
+    "code": "27.1",
+    "day": 27,
+    "week": 4,
+    "seq": 27.1,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "54",
+    "subject": {
+      "en": "RE: TOP SECRET",
+      "fr": "RE: TOP SECRET",
+      "de": "AW: STRENG GEHEIM",
+      "ru": "Тема: СОВЕРШЕННО СЕКРЕТНО",
+      "jp": "RE：機密",
+      "ko": "RE: 극 비 사 항",
+      "pt": "RE: ULTRASSECRETO",
+      "zhs": "回复：高度机密",
+      "zht": "回復：高度機密"
+    }
+  },
+  {
+    "code": "27.2",
+    "day": 27,
+    "week": 4,
+    "seq": 27.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "55",
+    "subject": {
+      "en": "RE: Movie night?",
+      "fr": "RE: Soirée ciné ?",
+      "de": "AW: Filmabend?",
+      "ru": "Тема: Ночь фильмов?",
+      "jp": "RE：映画の夜？",
+      "ko": "RE: 영화 관람회?",
+      "pt": "RE: Cineminha",
+      "zhs": "回复：电影之夜？",
+      "zht": "回復：電影之夜？"
+    }
+  },
+  {
+    "code": "29",
+    "day": 29,
+    "week": 5,
+    "seq": 29,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "44",
+    "subject": {
+      "en": "What do you know of holograms?",
+      "fr": "Que sais-tu des hologrammes ?",
+      "de": "Kennst du dich mit Hologrammen aus?",
+      "ru": "Что ты знаешь о голограммах?",
+      "jp": "ホログラムについて、どのくらい知っています？",
+      "ko": "홀로그램에 대해서 아는 것 있나요?",
+      "pt": "O que você acha de hologramas?",
+      "zhs": "你对全息影像了解多少？",
+      "zht": "妳對全息影像了解多少？"
+    }
+  },
+  {
+    "code": "29.1",
+    "day": 29,
+    "week": 5,
+    "seq": 29.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "56",
+    "subject": {
+      "en": "Lantern-2 [Week 1] Update Summary",
+      "fr": "Lanterne-2 [Semaine 1] Résumé de la mise à jour",
+      "de": "Laterne-2 [Woche 1] Zusammenfassung der Neuigkeiten",
+      "ru": "«Фонарь-2» [неделя 1]: краткие новости",
+      "jp": "ランタン二号「第一週」概要アップデート",
+      "ko": "랜턴-2 [1 주차] 최신 현황 요약",
+      "pt": "Lanterna-2 [SEMANA 1] Sumário de Atualizações",
+      "zhs": "明灯 2 号[第一周]更新概述",
+      "zht": "明燈 2 號[第壹周]更新概述"
+    }
+  },
+  {
+    "code": "30",
+    "day": 30,
+    "week": 5,
+    "seq": 30,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "pistachio"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "44",
+    "subject": {
+      "en": "RE: I have something for you.",
+      "fr": "RE: J'ai quelque chose pour toi.",
+      "de": "AW: Ich habe da etwas für dich.",
+      "ru": "Тема: У меня для тебя кое-что есть.",
+      "jp": "RE：預かりたいものがあります。",
+      "ko": "RE: 줄 것이 있어요.",
+      "pt": "RE: Tenho uma surpresa pra você.",
+      "zhs": "回复：我有东西要给你。",
+      "zht": "回復：我有東西要給妳。"
+    }
+  },
+  {
+    "code": "30",
+    "day": 30,
+    "week": 5,
+    "seq": 30,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "53",
+    "subject": {
+      "en": "RE: You still alive?",
+      "fr": "RE: Toujours en vie ?",
+      "de": "AW: Noch unter den Lebenden?",
+      "ru": "Тема: Ты ещё живой?",
+      "jp": "RE: 生きてる？",
+      "ko": "RE: 아직 살아있어요?",
+      "pt": "RE: Ainda tá vivo?",
+      "zhs": "回复：你还活着吗？",
+      "zht": "回復：妳還活著嗎？"
+    }
+  },
+  {
+    "code": "31.1",
+    "day": 31,
+    "week": 5,
+    "seq": 31.1,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "aubergine",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "57",
+    "subject": {
+      "en": "RE: Orbital Decay",
+      "fr": "RE: Décroissance orbitale",
+      "de": "AW: Zerfallender Orbit",
+      "ru": "Тема: Снижение орбиты",
+      "jp": "RE：軌道減衰について",
+      "ko": "RE: 궤도 감쇠",
+      "pt": "RE: Desvio Orbital",
+      "zhs": "回复：轨道衰减",
+      "zht": "回復：軌道衰減"
+    }
+  },
+  {
+    "code": "31.2",
+    "day": 31,
+    "week": 5,
+    "seq": 31.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "58",
+    "subject": {
+      "en": "RE: [subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "31.2",
+    "day": 31,
+    "week": 5,
+    "seq": 31.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "41",
+    "subject": {
+      "en": "RE: Persistent Orbital Decay",
+      "fr": "RE: Décroissance orbitale persistante",
+      "de": "AW: Wiederholt zerfallender Orbit",
+      "ru": "Тема: Неоднократное снижение орбиты",
+      "jp": "RE: 連続的な軌道減衰について。",
+      "ko": "RE: 계속되는 궤도 감쇠",
+      "pt": "RE: Persistência dos Desvios de Órbita",
+      "zhs": "回复：持续的轨道衰减",
+      "zht": "回復：持續的軌道衰減"
+    }
+  },
+  {
+    "code": "32",
+    "day": 32,
+    "week": 5,
+    "seq": 32,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "46",
+    "subject": {
+      "en": "A favour?",
+      "fr": "Un petit service ?",
+      "de": "Bitte um einen Gefallen ...",
+      "ru": "Можно?",
+      "jp": "手伝って？",
+      "ko": "부탁 하나 들어줄래요?",
+      "pt": "Faz um favor?",
+      "zhs": "帮个忙？",
+      "zht": "幫個忙？"
+    }
+  },
+  {
+    "code": "33.1",
+    "day": 33,
+    "week": 5,
+    "seq": 33.1,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "59",
+    "subject": {
+      "en": "FW: Games Night!",
+      "fr": "FW: Soirée jeux !",
+      "de": "WG: Spieleabend!",
+      "ru": "Отправка: Ночь игр!",
+      "jp": "RE：ゲームナイト！",
+      "ko": "FW: 게임의 밤!",
+      "pt": "ENC: Noite de Jogos!",
+      "zhs": "转发：游戏之夜！",
+      "zht": "轉發：遊戲之夜！"
+    }
+  },
+  {
+    "code": "33.2",
+    "day": 33,
+    "week": 5,
+    "seq": 33.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "48",
+    "subject": {
+      "en": "RE: Juniper",
+      "fr": "RE: Juniper",
+      "de": "AW: Wacholder",
+      "ru": "Тема: Хвоя",
+      "jp": "RE：ジュニパーについて。",
+      "ko": "RE: 쥬니퍼",
+      "pt": "RE: Zimbro",
+      "zhs": "回复：朱尼珀",
+      "zht": "回復：朱尼珀"
+    }
+  },
+  {
+    "code": "34",
+    "day": 34,
+    "week": 5,
+    "seq": 34,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "60",
+    "subject": {
+      "en": "RE: Look, I'm sorry...",
+      "fr": "RE: Écoute, je suis désolée",
+      "de": "AW: Hör zu, es tut mir leid ...",
+      "ru": "Тема: Слушай, мне очень жаль...",
+      "jp": "RE：ほんとすみません。",
+      "ko": "RE: 이봐요, 정말 미안해요...",
+      "pt": "RE: Olha, me desculpe...",
+      "zhs": "回复：听着，我很抱歉……",
+      "zht": "回復：聽著，我很抱歉……"
+    }
+  },
+  {
+    "code": "34",
+    "day": 34,
+    "week": 5,
+    "seq": 34,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "50",
+    "subject": {
+      "en": "Vinyl",
+      "fr": "Vinyle",
+      "de": "Vinyl",
+      "ru": "Пластинки",
+      "jp": "ビニールレコードについて。",
+      "ko": "음반",
+      "pt": "Vinil",
+      "zhs": "黑胶唱片",
+      "zht": "黑膠唱片"
+    }
+  },
+  {
+    "code": "34",
+    "day": 34,
+    "week": 5,
+    "seq": 34,
+    "starter": "Swan",
+    "utterances": [
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "Swan",
+      "canary"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "44",
+    "subject": {
+      "en": "Orbital Decay Update",
+      "fr": "Mise à jour sur la décroissance orbitale",
+      "de": "Neuigkeiten in Sachen „Zerfallender Orbit“",
+      "ru": "Новости по поводу снижения орбиты",
+      "jp": "軌道減衰のアップデート",
+      "ko": "궤도 감쇠에 대해",
+      "pt": "Atualização nos Desvios de Órbita",
+      "zhs": "轨道衰减更新",
+      "zht": "軌道衰減更新"
+    }
+  },
+  {
+    "code": "35",
+    "day": 35,
+    "week": 5,
+    "seq": 35,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "50",
+    "subject": {
+      "en": "Fireplace",
+      "fr": "Cheminée",
+      "de": "Kamin",
+      "ru": "Камин",
+      "jp": "暖炉",
+      "ko": "RE: 난로",
+      "pt": "",
+      "zhs": "壁炉",
+      "zht": "壁爐"
+    }
+  },
+  {
+    "code": "35.2",
+    "day": 35,
+    "week": 5,
+    "seq": 35.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "61",
+    "subject": {
+      "en": "Orbital Decay Update",
+      "fr": "Mise à jour sur la décroissance orbitale",
+      "de": "Neuigkeiten in Sachen „Zerfallender Orbit“",
+      "ru": "Новости по поводу снижения орбиты",
+      "jp": "軌道減衰のアップデート",
+      "ko": "궤도 감쇠에 대해",
+      "pt": "Atualização nos Desvios de Órbita",
+      "zhs": "轨道衰减更新",
+      "zht": "軌道衰減更新"
+    }
+  },
+  {
+    "code": "35.3",
+    "day": 35,
+    "week": 5,
+    "seq": 35.3,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "62",
+    "subject": {
+      "en": "Congrats!",
+      "fr": "Félicitations !",
+      "de": "Glückwunsch!",
+      "ru": "Мои поздравления!",
+      "jp": "おめでとう！",
+      "ko": "축하해요!",
+      "pt": "Parabéns!",
+      "zhs": "恭喜！",
+      "zht": "恭喜！"
+    }
+  },
+  {
+    "code": "35.4",
+    "day": 35,
+    "week": 5,
+    "seq": 35.4,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "52",
+    "subject": {
+      "en": "Can we have a chat",
+      "fr": "On peut discuter ?",
+      "de": "Können wir uns kurz unterhalten?",
+      "ru": "Мы можем поболтать?",
+      "jp": "話し合いませんか？",
+      "ko": "얘기 좀 할 수 있을까요",
+      "pt": "Podemos conversar?",
+      "zhs": "我们能谈谈吗",
+      "zht": "我們能談談嗎"
+    }
+  },
+  {
+    "code": "37.1",
+    "day": 37,
+    "week": 6,
+    "seq": 37.1,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Juniper",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "63",
+    "subject": {
+      "en": "RE: Painkillers",
+      "fr": "RE: Analgésiques",
+      "de": "AW: Schmerzmittel",
+      "ru": "Тема: Обезболивающие",
+      "jp": "RE：鎮痛剤について。",
+      "ko": "RE: 진통제",
+      "pt": "RE: Analgésicos",
+      "zhs": "回复：止痛药",
+      "zht": "回復：止痛藥"
+    }
+  },
+  {
+    "code": "37.2",
+    "day": 37,
+    "week": 6,
+    "seq": 37.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Juniper",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "64",
+    "subject": {
+      "en": "RE:Are you awake?",
+      "fr": "RE: Tu es réveillé ?",
+      "de": "AW: Bist du wach?",
+      "ru": "Тема: Ты не спишь?",
+      "jp": "RE：もう寝た？",
+      "ko": "RE:혹시 깨어있나요?",
+      "pt": "RE: Tá aí?",
+      "zhs": "回复：睡了吗？",
+      "zht": "回復：睡了嗎？"
+    }
+  },
+  {
+    "code": "38.1",
+    "day": 38,
+    "week": 6,
+    "seq": 38.1,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "65",
+    "subject": {
+      "en": "Some bad news",
+      "fr": "Mauvaises nouvelles",
+      "de": "Schlechte Nachrichten",
+      "ru": "Плохие новости",
+      "jp": "悪いお知らせです。",
+      "ko": "나쁜 소식",
+      "pt": "Algumas más notícias",
+      "zhs": "一些坏消息",
+      "zht": "壹些壞消息"
+    }
+  },
+  {
+    "code": "38.1",
+    "day": 38,
+    "week": 6,
+    "seq": 38.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "48",
+    "subject": {
+      "en": "RE: Defect Details",
+      "fr": "RE: Détails du défaut",
+      "de": "AW: Details zum Defekt",
+      "ru": "Тема: Подробности о неисправности",
+      "jp": "RE：欠陥について。",
+      "ko": "결함에 대한 상세 정보",
+      "pt": "RE: Detalhes do Defeito",
+      "zhs": "回复：缺陷详情",
+      "zht": "回復：缺陷詳情"
+    }
+  },
+  {
+    "code": "38.2",
+    "day": 38,
+    "week": 6,
+    "seq": 38.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "66",
+    "subject": {
+      "en": "[subject]",
+      "fr": "[objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "「タイトル」",
+      "ko": "[제목]",
+      "pt": "[assunto]",
+      "zhs": "[主题]",
+      "zht": "[主題]"
+    }
+  },
+  {
+    "code": "38.3",
+    "day": 38,
+    "week": 6,
+    "seq": 38.3,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "67",
+    "subject": {
+      "en": "Movies Tonight?",
+      "fr": "Films, ce soir ?",
+      "de": "Heute Abend Filme?",
+      "ru": "Как насчёт фильмов сегодня?",
+      "jp": "映画の夜？",
+      "ko": "영화 볼래요?",
+      "pt": "Vamo ver uns filmes?",
+      "zhs": "电影之夜？",
+      "zht": "電影之夜？"
+    }
+  },
+  {
+    "code": "39.1",
+    "day": 39,
+    "week": 6,
+    "seq": 39.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "54",
+    "subject": {
+      "en": "RE: FW: Decaying Orbit Defect Update",
+      "fr": "RE: FW: Actualisation concernant le défaut de la décroissance orbitale",
+      "de": "AW: WG: Neuigkeiten zum Problem des zerfallenden Orbits",
+      "ru": "Тема: Отправка: Новая информация по неисправности",
+      "jp": "FW：減衰軌道の欠陥について。",
+      "ko": "RE: FW: 궤도 감쇠 결함에 대해",
+      "pt": "RE: ENC: Atualização no Defeito do Desvio de Órbita",
+      "zhs": "转发：衰变衰减缺陷最新消息",
+      "zht": "轉發：衰變衰減缺陷最新消息"
+    }
+  },
+  {
+    "code": "39.2",
+    "day": 39,
+    "week": 6,
+    "seq": 39.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "57",
+    "subject": {
+      "en": "Medical Report",
+      "fr": "Rapport médical",
+      "de": "Medizinischer Bericht",
+      "ru": "Медицинский отчёт",
+      "jp": "医療レポートについて。",
+      "ko": "의료 진단서",
+      "pt": "Relatório Médico",
+      "zhs": "医疗报告",
+      "zht": "醫療報告"
+    }
+  },
+  {
+    "code": "39.3",
+    "day": 39,
+    "week": 6,
+    "seq": 39.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "69",
+    "subject": {
+      "en": "This Weekend",
+      "fr": "Ce week-end",
+      "de": "Dieses Wochenende",
+      "ru": "Эти выходные",
+      "jp": "週末について。",
+      "ko": "이번 주말",
+      "pt": "Fim de Semana",
+      "zhs": "关于本周末",
+      "zht": "關於本周末"
+    }
+  },
+  {
+    "code": "39.4",
+    "day": 39,
+    "week": 6,
+    "seq": 39.4,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "70",
+    "subject": {
+      "en": "Vegetation Extravaganza",
+      "fr": "Festival végétatif",
+      "de": "Ultimatives Dahinvegetieren?",
+      "ru": "Фантастический расцвет",
+      "jp": "植物エクストラバガンザ！",
+      "ko": "식물들끼리 뭉칩시다",
+      "pt": "Vamo vegetar?",
+      "zhs": "植物大表演",
+      "zht": "植物大表演"
+    }
+  },
+  {
+    "code": "40",
+    "day": 40,
+    "week": 6,
+    "seq": 40,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "71",
+    "subject": {
+      "en": "The day has come...",
+      "fr": "C'est le grand jour...",
+      "de": "Es ist soweit ...",
+      "ru": "День настал...",
+      "jp": "待ちくたびれた！今日は…",
+      "ko": "그 날이 왔군요...",
+      "pt": "O grande dia chegou...",
+      "zhs": "翘首以盼的今日……",
+      "zht": "翹首以盼的今日……"
+    }
+  },
+  {
+    "code": "41.1",
+    "day": 41,
+    "week": 6,
+    "seq": 41.1,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "marmalade"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "59",
+    "subject": {
+      "en": "RE: Sketches",
+      "fr": "RE: Croquis",
+      "de": "AW: Skizzen",
+      "ru": "Тема: Наброски",
+      "jp": "RE: スケッチ",
+      "ko": "RE: 스케치",
+      "pt": "RE: Rascunhos",
+      "zhs": "回复：素描",
+      "zht": "回復：素描"
+    }
+  },
+  {
+    "code": "41.2",
+    "day": 41,
+    "week": 6,
+    "seq": 41.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "vermillion"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "60",
+    "subject": {
+      "en": "A humble request",
+      "fr": "Une humble requête",
+      "de": "Eine bescheidene Bitte",
+      "ru": "Смиренная просьба",
+      "jp": "小さなおねだり",
+      "ko": "조심스럽게 부탁 하나 할게요",
+      "pt": "Um pedido bobo",
+      "zhs": "一个小小的请求",
+      "zht": "壹個小小的請求"
+    }
+  },
+  {
+    "code": "41.3",
+    "day": 41,
+    "week": 6,
+    "seq": 41.3,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "61",
+    "subject": {
+      "en": "[subject]",
+      "fr": "[objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "「タイトル」",
+      "ko": "[제목]",
+      "pt": "[assunto]",
+      "zhs": "[主题]",
+      "zht": "[主題]"
+    }
+  },
+  {
+    "code": "41.4",
+    "day": 41,
+    "week": 6,
+    "seq": 41.4,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "72",
+    "subject": {
+      "en": "Probe Launch",
+      "fr": "Lancement de la sonde",
+      "de": "Start der Sonde",
+      "ru": "Запуск зонда",
+      "jp": "探知機の発射について。",
+      "ko": "무인 탐사선 발사",
+      "pt": "Lançamento da Sonda",
+      "zhs": "探测器发射",
+      "zht": "探測器發射"
+    }
+  },
+  {
+    "code": "42",
+    "day": 42,
+    "week": 6,
+    "seq": 42,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "73",
+    "subject": {
+      "en": "Lateness",
+      "fr": "Retard",
+      "de": "Verspätung",
+      "ru": "Опоздания",
+      "jp": "遅刻しました。",
+      "ko": "지각",
+      "pt": "Atraso",
+      "zhs": "迟到",
+      "zht": "遲到"
+    }
+  },
+  {
+    "code": "42.2",
+    "day": 42,
+    "week": 6,
+    "seq": 42.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": "Swan",
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "74",
+    "subject": {
+      "en": "Probe Report",
+      "fr": "Rapport sur la sonde",
+      "de": "Bericht zum Sondenstart",
+      "ru": "Отчёт по зонду",
+      "jp": "探知機のレポートについて。",
+      "ko": "탐사선 보고",
+      "pt": "Relatório da Sonda",
+      "zhs": "探测器报告",
+      "zht": "探測器報告"
+    }
+  },
+  {
+    "code": "42.25",
+    "day": 42,
+    "week": 6,
+    "seq": 42.25,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "60",
+    "subject": {
+      "en": "RE: Juniper",
+      "fr": "RE: Juniper",
+      "de": "AW: Wacholder",
+      "ru": "Тема: Хвоя",
+      "jp": "RE: ジュニパー",
+      "ko": "RE: 쥬니퍼",
+      "pt": "RE: Zimbro",
+      "zhs": "回复：朱尼珀",
+      "zht": "回復：朱尼珀"
+    }
+  },
+  {
+    "code": "42.3",
+    "day": 42,
+    "week": 6,
+    "seq": 42.3,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "75",
+    "subject": {
+      "en": "Chin Up",
+      "fr": "Garde le moral",
+      "de": "Kopf hoch",
+      "ru": "Выше нос",
+      "jp": "元気を出して",
+      "ko": "기죽지 말아요",
+      "pt": "Levanta a cabeça, Princesa!",
+      "zhs": "不要气馁",
+      "zht": "不要氣餒"
+    }
+  },
+  {
+    "code": "42.4",
+    "day": 42,
+    "week": 6,
+    "seq": 42.4,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "76",
+    "subject": {
+      "en": "[Subject]",
+      "fr": "[Objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "[제목]",
+      "pt": "[assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "43",
+    "day": 43,
+    "week": 7,
+    "seq": 43,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "61",
+    "subject": {
+      "en": "[subject]",
+      "fr": "[Objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "「タイトル」",
+      "ko": "[제목]",
+      "pt": "[assunto]",
+      "zhs": "[主题]",
+      "zht": "[主題]"
+    }
+  },
+  {
+    "code": "43.1",
+    "day": 43,
+    "week": 7,
+    "seq": 43.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "77",
+    "subject": {
+      "en": "IT BEGINS",
+      "fr": "C'EST PARTI",
+      "de": "ES IST SOWEIT",
+      "ru": "НАЧИНАЕМ",
+      "jp": "開始！",
+      "ko": "이제 시작이에요",
+      "pt": "VAI COMEÇAR. A. MARATONAAAA!",
+      "zhs": "开始",
+      "zht": "開始"
+    }
+  },
+  {
+    "code": "44",
+    "day": 44,
+    "week": 7,
+    "seq": 44,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "pistachio"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "65",
+    "subject": {
+      "en": "RE: Botanical Help",
+      "fr": "RE: Aide botanique",
+      "de": "AW: Hilfe in Sachen Botanik",
+      "ru": "Тема: Ботаническая помощь",
+      "jp": "RE：植物の問題",
+      "ko": "RE: 식물 문제",
+      "pt": "RE: Ajuda Botânica",
+      "zhs": "回复：植物学帮助",
+      "zht": "回復：植物學幫助"
+    }
+  },
+  {
+    "code": "44.2",
+    "day": 44,
+    "week": 7,
+    "seq": 44.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "78",
+    "subject": {
+      "en": "New Probe Briefing",
+      "fr": "Instructions pour la nouvelle sonde",
+      "de": "Besprechung zur neuen Sondenmission",
+      "ru": "Новый брифинг по зонду",
+      "jp": "新しい探知機につして。",
+      "ko": "새 탐사선 회의",
+      "pt": "Instruções para uma nova sonda",
+      "zhs": "新探测器简会",
+      "zht": "新探測器簡會"
+    }
+  },
+  {
+    "code": "44.3",
+    "day": 44,
+    "week": 7,
+    "seq": 44.3,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "79",
+    "subject": {
+      "en": "RE: Earth Movies",
+      "fr": "RE: Films terriens",
+      "de": "AW: Filme von der Erde",
+      "ru": "Тема: Земные фильмы",
+      "jp": "RE：地球映画",
+      "ko": "RE: 지구 영화들",
+      "pt": "RE: Filmes Terráqueos",
+      "zhs": "回复：地球电影",
+      "zht": "回復：地球電影"
+    }
+  },
+  {
+    "code": "45.1",
+    "day": 45,
+    "week": 7,
+    "seq": 45.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "63",
+    "subject": {
+      "en": "Artifacting",
+      "fr": "Production d'artefacts",
+      "de": "Darstellungsartefakte",
+      "ru": "Визуальные артефакты",
+      "jp": "人工グラフィック",
+      "ko": "아트팩트 현상",
+      "pt": "Bizarrices",
+      "zhs": "人造影像",
+      "zht": "人造影像"
+    }
+  },
+  {
+    "code": "46.1",
+    "day": 46,
+    "week": 7,
+    "seq": 46.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "80",
+    "subject": {
+      "en": "Ambient Radiation Levels",
+      "fr": "Niveaux de radiation ambiante",
+      "de": "Pegel der Umgebungsstrahlung",
+      "ru": "Наружный уровень радиации",
+      "jp": "環境の放射線レベル",
+      "ko": "방사능 수치",
+      "pt": "Níveis de Radiação",
+      "zhs": "环境辐射水平",
+      "zht": "環境輻射水平"
+    }
+  },
+  {
+    "code": "46.2",
+    "day": 46,
+    "week": 7,
+    "seq": 46.2,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "81",
+    "subject": {
+      "en": "Spooky Radiation",
+      "fr": "Radiations inquiétantes",
+      "de": "Schauerliche Strahlung",
+      "ru": "Зловещая радиация",
+      "jp": "恐ろしい放射線",
+      "ko": "무시무시한 방사능",
+      "pt": "Space-Walking Dead?",
+      "zhs": "可怕的辐射",
+      "zht": "可怕的輻射"
+    }
+  },
+  {
+    "code": "46.2",
+    "day": 46,
+    "week": 7,
+    "seq": 46.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "68",
+    "subject": {
+      "en": "RE: Radiation Risk",
+      "fr": "RE: Risque de radiations",
+      "de": "AW: Risiko durch Strahlung",
+      "ru": "Тема: Опасность радиации",
+      "jp": "RE：放射線リスク",
+      "ko": "RE: 방사능의 위험성",
+      "pt": "RE: Risco de Radiação",
+      "zhs": "回复：辐射风险",
+      "zht": "回復：輻射風險"
+    }
+  },
+  {
+    "code": "46.3",
+    "day": 46,
+    "week": 7,
+    "seq": 46.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "56",
+    "subject": {
+      "en": "RE: Radiation Report",
+      "fr": "RE: Rapport sur les radiations",
+      "de": "AW: Bericht über Strahlung",
+      "ru": "Тема: Отчёт о радиации",
+      "jp": "RE：放射線レポート",
+      "ko": "RE: 방사능에 대해 보고",
+      "pt": "RE: Relatório da Radiação",
+      "zhs": "回复：辐射报告",
+      "zht": "回復：輻射報告"
+    }
+  },
+  {
+    "code": "47",
+    "day": 47,
+    "week": 7,
+    "seq": 47,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "69",
+    "subject": {
+      "en": "RE: Lunch",
+      "fr": "RE: Déjeuner",
+      "de": "AW: Mittagessen",
+      "ru": "Тема: Обед",
+      "jp": "RE：昼飯",
+      "ko": "RE: 점심",
+      "pt": "RE: Almoço",
+      "zhs": "回复：午餐",
+      "zht": "回復：午餐"
+    }
+  },
+  {
+    "code": "47",
+    "day": 47,
+    "week": 7,
+    "seq": 47,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "pistachio"
+    ],
+    "audience": [
+      "Marmalade",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "77",
+    "subject": {
+      "en": "Kittens",
+      "fr": "Chatons",
+      "de": "Katzenjunge",
+      "ru": "Котята",
+      "jp": "子猫ちゃん",
+      "ko": "고양이들",
+      "pt": "Gatinhos",
+      "zhs": "小猫",
+      "zht": "小貓"
+    }
+  },
+  {
+    "code": "48",
+    "day": 48,
+    "week": 7,
+    "seq": 48,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "65",
+    "subject": {
+      "en": "[subject]",
+      "fr": "[objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "「タイトル」",
+      "ko": "[제목]",
+      "pt": "[assunto]",
+      "zhs": "[主题]",
+      "zht": "[主題]"
+    }
+  },
+  {
+    "code": "49.1",
+    "day": 49,
+    "week": 7,
+    "seq": 49.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "82",
+    "subject": {
+      "en": "Please Listen",
+      "fr": "Écoutez ce que j'ai à dire",
+      "de": "Hört bitte zu",
+      "ru": "Пожалуйста, послушайте",
+      "jp": "聞いてください。",
+      "ko": "제 말 들어주세요",
+      "pt": "Leiam. Agora.",
+      "zhs": "请听我说",
+      "zht": "請聽我說"
+    }
+  },
+  {
+    "code": "49.2",
+    "day": 49,
+    "week": 7,
+    "seq": 49.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "59",
+    "subject": {
+      "en": "RE: Arnold-475M Development",
+      "fr": "RE: Évolution d'Arnold-475M",
+      "de": "AW: Neue Erkenntnisse über Arnold-475M",
+      "ru": "Тема: Развитие ситуации с Арнольдом-475М",
+      "jp": "RE：アルノルドー４７５Ｍ惑星の調査進展について。",
+      "ko": "RE: 아놀드-475M 현황",
+      "pt": "RE: Descobertas sobre o Arnold-475M",
+      "zhs": "回复：阿诺德-475M 星的进展",
+      "zht": "回復：阿諾德-475M 星的進展"
+    }
+  },
+  {
+    "code": "49.3",
+    "day": 49,
+    "week": 7,
+    "seq": 49.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "83",
+    "subject": {
+      "en": "Mission Statement",
+      "fr": "Objectif de la mission",
+      "de": "Missionsbeschreibung",
+      "ru": "Программное заявление",
+      "jp": "任務レポート",
+      "ko": "임무에 대해",
+      "pt": "Objetivo da Missão",
+      "zhs": "任务陈述",
+      "zht": "任務陳述"
+    }
+  },
+  {
+    "code": "49.4",
+    "day": 49,
+    "week": 7,
+    "seq": 49.4,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "84",
+    "subject": {
+      "en": "RE: [Subject]",
+      "fr": "RE: [Objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [Assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "50.1",
+    "day": 50,
+    "week": 8,
+    "seq": 50.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "85",
+    "subject": {
+      "en": "Briefing Recap",
+      "fr": "Récapitulatif de la réunion",
+      "de": "Zusammenfassung des Meetings",
+      "ru": "Краткие итоги инструктажа",
+      "jp": "会議概要",
+      "ko": "오늘 회의에 대해",
+      "pt": "Ata da Reunião",
+      "zhs": "会议概述",
+      "zht": "會議概述"
+    }
+  },
+  {
+    "code": "50.2",
+    "day": 50,
+    "week": 8,
+    "seq": 50.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "86",
+    "subject": {
+      "en": " RE: [Subject]",
+      "fr": "RE: [Objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [Assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "50.2",
+    "day": 50,
+    "week": 8,
+    "seq": 50.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "69",
+    "subject": {
+      "en": "So...",
+      "fr": "Donc...",
+      "de": "Also ...",
+      "ru": "Итак...",
+      "jp": "で？",
+      "ko": "그래서...",
+      "pt": "Então...",
+      "zhs": "所以……",
+      "zht": "所以……"
+    }
+  },
+  {
+    "code": "50.3",
+    "day": 50,
+    "week": 8,
+    "seq": 50.3,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "83",
+    "subject": {
+      "en": "RE: About my role...",
+      "fr": "RE: Concernant mon rôle...",
+      "de": "AW: Meine Rolle hier an Bord",
+      "ru": "Тема: О моей роли...",
+      "jp": "RE: 私の役割について。",
+      "ko": "RE: 제 역할에 대해서...",
+      "pt": "RE: Quanto a minha função...",
+      "zhs": "回复：关于我的职责……",
+      "zht": "回復：關於我的職責……"
+    }
+  },
+  {
+    "code": "50.4",
+    "day": 50,
+    "week": 8,
+    "seq": 50.4,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "73",
+    "subject": {
+      "en": "RE: Be Honest",
+      "fr": "RE: Sois franche",
+      "de": "AW: Eine ehrliche Antwort, bitte",
+      "ru": "Тема: Скажи честно",
+      "jp": "RE：ぶっちゃけ",
+      "ko": "RE: 솔직하게 말해주세요",
+      "pt": "RE: Seja Honesta",
+      "zhs": "回复：说句实话",
+      "zht": "回復：說句實話"
+    }
+  },
+  {
+    "code": "50.6",
+    "day": 50,
+    "week": 8,
+    "seq": 50.6,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "64",
+    "subject": {
+      "en": "New Hardware",
+      "fr": "Nouveau hardware",
+      "de": "Neue Geräte",
+      "ru": "Новое аппаратное обеспечение",
+      "jp": "新しいハードウェアについて",
+      "ko": "새 하드웨어",
+      "pt": "Novo Dispositivo",
+      "zhs": "新硬件",
+      "zht": "新硬件"
+    }
+  },
+  {
+    "code": "51.1",
+    "day": 51,
+    "week": 8,
+    "seq": 51.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "juniper",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "87",
+    "subject": {
+      "en": "New Radiation Levels",
+      "fr": "Nouveaux niveaux de radiation",
+      "de": "Veränderung der Strahlungswerte",
+      "ru": "Новый уровень радиации",
+      "jp": "新しい放射線レベル",
+      "ko": "새로운 방사능 수치",
+      "pt": "Novos Níveis de Radiação",
+      "zhs": "新的辐射水平",
+      "zht": "新的輻射水平"
+    }
+  },
+  {
+    "code": "51.2",
+    "day": 51,
+    "week": 8,
+    "seq": 51.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "pistachio"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "88",
+    "subject": {
+      "en": "RE: Heads up",
+      "fr": "RE: Juste pour info",
+      "de": "AW: Sei vorgewarnt",
+      "ru": "Тема: Внимание",
+      "jp": "RE：顔を上げてください。",
+      "ko": "RE: 사전 경고",
+      "pt": "RE: Ajuda na Plantação",
+      "zhs": "回复：抬起头来",
+      "zht": "回復：擡起頭來"
+    }
+  },
+  {
+    "code": "51.2",
+    "day": 51,
+    "week": 8,
+    "seq": 51.2,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "66",
+    "subject": {
+      "en": "Hold up.",
+      "fr": "Attends.",
+      "de": "Bevor du Schwan kontaktierst",
+      "ru": "Погоди.",
+      "jp": "待って",
+      "ko": "잠깐만요.",
+      "pt": "Espera aí",
+      "zhs": "等一下。",
+      "zht": "等壹下。"
+    }
+  },
+  {
+    "code": "51.3",
+    "day": 51,
+    "week": 8,
+    "seq": 51.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "67",
+    "subject": {
+      "en": "RE: Ambient Radiation Progression",
+      "fr": "RE: Progression des radiations ambiantes",
+      "de": "AW: Erneute Steigerung des Strahlungsniveaus",
+      "ru": "Тема: Повышение уровня радиации",
+      "jp": "RE：周囲放射線の進行",
+      "ko": "RE: 주위 방사능 수치 현황",
+      "pt": "RE: Progressão na Radiação do Ambiente",
+      "zhs": "回复：环境辐射进度",
+      "zht": "回復：環境輻射進度"
+    }
+  },
+  {
+    "code": "53.1",
+    "day": 53,
+    "week": 8,
+    "seq": 53.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "75",
+    "subject": {
+      "en": "I need some advice.",
+      "fr": "J'ai besoin de conseils.",
+      "de": "Ich könnte deinen Rat gebrauchen.",
+      "ru": "Мне нужен совет.",
+      "jp": "いくつかの提案が必要です。",
+      "ko": "조언이 필요해요.",
+      "pt": "Eu preciso de conselhos.",
+      "zhs": "我需要一些建议。",
+      "zht": "我需要壹些建議。"
+    }
+  },
+  {
+    "code": "54.1",
+    "day": 54,
+    "week": 8,
+    "seq": 54.1,
+    "starter": "pistachio",
+    "utterances": [
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "pistachio",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "89",
+    "subject": {
+      "en": "Hey",
+      "fr": "Salut",
+      "de": "Hallöchen",
+      "ru": "Привет",
+      "jp": "やあ",
+      "ko": "안녕",
+      "pt": "Ei",
+      "zhs": "嘿",
+      "zht": "嘿"
+    }
+  },
+  {
+    "code": "54.2",
+    "day": 54,
+    "week": 8,
+    "seq": 54.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "pistachio",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "pistachio"
+    ],
+    "audience": [
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "76",
+    "subject": {
+      "en": "RE: [subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [Assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "54.2",
+    "day": 54,
+    "week": 8,
+    "seq": 54.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Canary",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "69",
+    "subject": {
+      "en": "A favour",
+      "fr": "Un petit service",
+      "de": "Ein Gefallen",
+      "ru": "Одолжение",
+      "jp": "手伝って",
+      "ko": "부탁 하나",
+      "pt": "Um Favor",
+      "zhs": "一个小忙",
+      "zht": "壹個小忙"
+    }
+  },
+  {
+    "code": "54.2",
+    "day": 54,
+    "week": 8,
+    "seq": 54.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "72",
+    "subject": {
+      "en": "Malfunctions",
+      "fr": "Dysfonctionnements",
+      "de": "Störungen",
+      "ru": "Неполадки",
+      "jp": "故障",
+      "ko": "고장",
+      "pt": "Falhas",
+      "zhs": "故障",
+      "zht": "故障"
+    }
+  },
+  {
+    "code": "55.1",
+    "day": 55,
+    "week": 8,
+    "seq": 55.1,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "90",
+    "subject": {
+      "en": "A positive note",
+      "fr": "Une note positive",
+      "de": "Etwas Positives",
+      "ru": "Кое-что позитивное",
+      "jp": "いい知らせです。",
+      "ko": "긍정적인 소식",
+      "pt": "Uma mensagem positiva",
+      "zhs": "好消息",
+      "zht": "好消息"
+    }
+  },
+  {
+    "code": "55.2",
+    "day": 55,
+    "week": 8,
+    "seq": 55.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "89",
+    "subject": {
+      "en": "Morning!",
+      "fr": "Bonjour !",
+      "de": "Moin!",
+      "ru": "С утречком!",
+      "jp": "おはよう！",
+      "ko": "좋은 아침!",
+      "pt": "Dia!",
+      "zhs": "早上好！",
+      "zht": "早上好！"
+    }
+  },
+  {
+    "code": "55.2",
+    "day": 55,
+    "week": 8,
+    "seq": 55.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "90",
+    "subject": {
+      "en": "???",
+      "fr": "???",
+      "de": "??",
+      "ru": "???",
+      "jp": "？？？",
+      "ko": "???",
+      "pt": "???",
+      "zhs": "？？？",
+      "zht": "？？？"
+    }
+  },
+  {
+    "code": "55.3",
+    "day": 55,
+    "week": 8,
+    "seq": 55.3,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "91",
+    "subject": {
+      "en": "RE: [Subject]",
+      "fr": "RE: [Objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [Assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "55.4",
+    "day": 55,
+    "week": 8,
+    "seq": 55.4,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Pistachio",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "92",
+    "subject": {
+      "en": "Top floor is clear",
+      "fr": "Elle n'est pas à l'étage supérieur",
+      "de": "Nichts auf der 3. Etage",
+      "ru": "На верхнем уровне всё чисто",
+      "jp": "最高層なし",
+      "ko": "꼭대기 층에는 없어요",
+      "pt": "Andar superior está vazio",
+      "zhs": "顶层没有发现",
+      "zht": "頂層沒有發現"
+    }
+  },
+  {
+    "code": "56",
+    "day": 56,
+    "week": 8,
+    "seq": 56,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "Swan"
+    ],
+    "audience": [
+      "Canary"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Canary",
+    "richestId": "73",
+    "subject": {
+      "en": "RE: Status Report",
+      "fr": "RE: Rapport de situation",
+      "de": "AW: Statusbericht",
+      "ru": "Тема: Сводка",
+      "jp": "RE：状況レポート",
+      "ko": "RE: 현황 보고",
+      "pt": "RE: Relatório da Situação",
+      "zhs": "回复：状态报告",
+      "zht": "回復：狀態報告"
+    }
+  },
+  {
+    "code": "57",
+    "day": 57,
+    "week": 9,
+    "seq": 57,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "vermillion",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "94",
+    "subject": {
+      "en": "Let's go home. ",
+      "fr": "On rentre.",
+      "de": "Auf nach Hause.",
+      "ru": "Летим домой.",
+      "jp": "家に帰りましょう。",
+      "ko": "집에 갑시다.",
+      "pt": "Vamos pra casa.",
+      "zhs": "我们回家吧。",
+      "zht": "我們回家吧。"
+    }
+  },
+  {
+    "code": "58",
+    "day": 58,
+    "week": 9,
+    "seq": 58,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "95",
+    "subject": {
+      "en": "  What's going on?",
+      "fr": "Que se passe-t-il ?",
+      "de": "Was geht hier vor?",
+      "ru": "Что происходит?",
+      "jp": "どういうこと？",
+      "ko": "무슨 일이죠?",
+      "pt": "O que tá rolando?",
+      "zhs": "怎么回事？",
+      "zht": "怎麽回事？"
+    }
+  },
+  {
+    "code": "59.1",
+    "day": 59,
+    "week": 9,
+    "seq": 59.1,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "96",
+    "subject": {
+      "en": "Hey",
+      "fr": "Salut",
+      "de": "Hallöchen",
+      "ru": "Привет",
+      "jp": "よう",
+      "ko": "안녕",
+      "pt": "Ei",
+      "zhs": "嘿",
+      "zht": "嘿"
+    }
+  },
+  {
+    "code": "59.2",
+    "day": 59,
+    "week": 9,
+    "seq": 59.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "marmalade"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "83",
+    "subject": {
+      "en": "RE: Juniper",
+      "fr": "RE: Juniper",
+      "de": "AW: Wacholder",
+      "ru": "Тема: Хвоя",
+      "jp": "RE: ジュニパーさんについて。",
+      "ko": "RE: 쥬니퍼",
+      "pt": "RE: Zimbro",
+      "zhs": "回复：朱尼珀",
+      "zht": "回復：朱尼珀"
+    }
+  },
+  {
+    "code": "59.3",
+    "day": 59,
+    "week": 9,
+    "seq": 59.3,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "97",
+    "subject": {
+      "en": "I'm here if you need me. ",
+      "fr": "Je suis là si tu as besoin de moi.",
+      "de": "Ich bin hier, wenn du mich brauchst.",
+      "ru": "Если я тебе нужен, я тут.",
+      "jp": "わたしはここにいるよ。",
+      "ko": "도움이 필요하면 말해요.",
+      "pt": "Tô aqui se precisar de mim",
+      "zhs": "如果你需要的话，我就在这里。",
+      "zht": "如果妳需要的話，我就在這裏。"
+    }
+  },
+  {
+    "code": "59.4",
+    "day": 59,
+    "week": 9,
+    "seq": 59.4,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "79",
+    "subject": {
+      "en": "RE: I might have a solution.",
+      "fr": "RE: Je crois avoir une solution.",
+      "de": "AW: Vielleicht eine Lösung",
+      "ru": "Тема: Возможно, у меня есть решение.",
+      "jp": "RE: 何とかなるかも！",
+      "ko": "RE: 해결책을 찾은 것 같아요.",
+      "pt": "RE: Acho que tenho uma solução",
+      "zhs": "回复：也许有办法了。",
+      "zht": "回復：也許有辦法了。"
+    }
+  },
+  {
+    "code": "60",
+    "day": 60,
+    "week": 9,
+    "seq": 60,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "vermillion"
+    ],
+    "audience": [
+      "Canary",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "84",
+    "subject": {
+      "en": "I want to apologise",
+      "fr": "Je voulais m'excuser",
+      "de": "Ich muss mich entschuldigen",
+      "ru": "Хочу извиниться",
+      "jp": "謝りたい。",
+      "ko": "사과하고 싶어요",
+      "pt": "Queria pedir desculpas",
+      "zhs": "我想要道歉",
+      "zht": "我想要道歉"
+    }
+  },
+  {
+    "code": "60",
+    "day": 60,
+    "week": 9,
+    "seq": 60,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "80",
+    "subject": {
+      "en": "Anchors",
+      "fr": "Ancres",
+      "de": "Anker",
+      "ru": "Якоря",
+      "jp": "アンカーについて。",
+      "ko": "앵커",
+      "pt": "Âncoras",
+      "zhs": "锚机",
+      "zht": "錨機"
+    }
+  },
+  {
+    "code": "61.1",
+    "day": 61,
+    "week": 9,
+    "seq": 61.1,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "81",
+    "subject": {
+      "en": "RE: [Subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE: 「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "61.2",
+    "day": 61,
+    "week": 9,
+    "seq": 61.2,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Vermillion",
+    "richestId": "85",
+    "subject": {
+      "en": "Juniper",
+      "fr": "Juniper",
+      "de": "Wacholder",
+      "ru": "Хвоя",
+      "jp": "ジュニパーさんについて。",
+      "ko": "쥬니퍼",
+      "pt": "Zimbro",
+      "zhs": "朱尼珀",
+      "zht": "朱尼珀"
+    }
+  },
+  {
+    "code": "61.3",
+    "day": 61,
+    "week": 9,
+    "seq": 61.3,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary",
+      "marmalade",
+      "vermillion"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "group",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "98",
+    "subject": {
+      "en": "It's back",
+      "fr": "C'est de retour",
+      "de": "Sie ist wieder da",
+      "ru": "Снова начинается",
+      "jp": "まただ",
+      "ko": "또 발생하고 있어요",
+      "pt": "E voltou",
+      "zhs": "又开始了",
+      "zht": "又開始了"
+    }
+  },
+  {
+    "code": "62.1",
+    "day": 62,
+    "week": 9,
+    "seq": 62.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Canary",
+      "Juniper",
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "99",
+    "subject": {
+      "en": "Take two.",
+      "fr": "Deuxième essai.",
+      "de": "2. Versuch",
+      "ru": "Дубль два.",
+      "jp": "再挑戦",
+      "ko": "두 번째 시도",
+      "pt": "Segunda tentativa.",
+      "zhs": "二次离开尝试。",
+      "zht": "二次離開嘗試。"
+    }
+  },
+  {
+    "code": "62.2",
+    "day": 62,
+    "week": 9,
+    "seq": 62.2,
+    "starter": "vermillion",
+    "utterances": [
+      {
+        "author": "vermillion",
+        "external": false
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "vermillion",
+      "juniper"
+    ],
+    "audience": [
+      "Juniper",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "100",
+    "subject": {
+      "en": "Luggage",
+      "fr": "Bagages",
+      "de": "Gepäck",
+      "ru": "Багаж",
+      "jp": "荷物について",
+      "ko": "짐",
+      "pt": "Bagagem",
+      "zhs": "行李",
+      "zht": "行李"
+    }
+  },
+  {
+    "code": "62.2",
+    "day": 62,
+    "week": 9,
+    "seq": 62.2,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      },
+      {
+        "author": "Swan",
+        "external": true
+      },
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper",
+      "Swan"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": "Swan",
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "101",
+    "subject": {
+      "en": "RE: [Subject]",
+      "fr": "RE: [Objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE：「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [Assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "63.1",
+    "day": 63,
+    "week": 9,
+    "seq": 63.1,
+    "starter": "marmalade",
+    "utterances": [
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      },
+      {
+        "author": "aubergine",
+        "external": false
+      }
+    ],
+    "participants": [
+      "marmalade",
+      "aubergine"
+    ],
+    "audience": [
+      "Aubergine",
+      "Marmalade"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "84",
+    "subject": {
+      "en": "[Subject]",
+      "fr": "[objet]",
+      "de": "[Betreff]",
+      "ru": "[тема]",
+      "jp": "「タイトル」",
+      "ko": "[제목]",
+      "pt": "[Assunto]",
+      "zhs": "[主题]",
+      "zht": "[主題]"
+    }
+  },
+  {
+    "code": "63.2",
+    "day": 63,
+    "week": 9,
+    "seq": 63.2,
+    "starter": "canary",
+    "utterances": [
+      {
+        "author": "canary",
+        "external": false
+      }
+    ],
+    "participants": [
+      "canary"
+    ],
+    "audience": [
+      "Aubergine",
+      "Juniper",
+      "Marmalade",
+      "Vermillion"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Juniper",
+    "richestId": "102",
+    "subject": {
+      "en": "Cease Email Communication",
+      "fr": "Arrêtez la communication par e-mail",
+      "de": "Einstellung der Kommunikation per E-Mail",
+      "ru": "Прекращаем переписку",
+      "jp": "メイルの発信は一切停止してください。",
+      "ko": "이메일 사용은 멈춰요",
+      "pt": "Encerrem as comunicações por E-mail",
+      "zhs": "停止邮件沟通",
+      "zht": "停止郵件溝通"
+    }
+  },
+  {
+    "code": "67",
+    "day": 67,
+    "week": 10,
+    "seq": 67,
+    "starter": "aubergine",
+    "utterances": [
+      {
+        "author": "aubergine",
+        "external": false
+      },
+      {
+        "author": "marmalade",
+        "external": false
+      }
+    ],
+    "participants": [
+      "aubergine",
+      "marmalade"
+    ],
+    "audience": [
+      "Aubergine"
+    ],
+    "externalName": null,
+    "kind": "dialog",
+    "note": false,
+    "richestOwner": "Aubergine",
+    "richestId": "86",
+    "subject": {
+      "en": "RE: [Subject]",
+      "fr": "RE: [objet]",
+      "de": "AW: [Betreff]",
+      "ru": "Тема: [тема]",
+      "jp": "RE: 「タイトル」",
+      "ko": "RE: [제목]",
+      "pt": "RE: [assunto]",
+      "zhs": "回复：[主题]",
+      "zht": "回復：[主題]"
+    }
+  },
+  {
+    "code": "70",
+    "day": 70,
+    "week": 10,
+    "seq": 70,
+    "starter": "juniper",
+    "utterances": [
+      {
+        "author": "juniper",
+        "external": false
+      }
+    ],
+    "participants": [
+      "juniper"
+    ],
+    "audience": [
+      "Pistachio"
+    ],
+    "externalName": null,
+    "kind": "broadcast",
+    "note": false,
+    "richestOwner": "Pistachio",
+    "richestId": "95",
+    "subject": {
+      "en": "I miss you.",
+      "fr": "Tu me manques.",
+      "de": "Du fehlst mir.",
+      "ru": "Мне тебя не хватает.",
+      "jp": "君に会いたい。",
+      "ko": "보고 싶어요.",
+      "pt": "Estou com saudades de você.",
+      "zhs": "我好想你。",
+      "zht": "我好想妳。"
+    }
+  },
+  {
+    "code": "75",
+    "day": 75,
+    "week": 11,
+    "seq": 75,
+    "starter": "Alabaster Alert System",
+    "utterances": [
+      {
+        "author": "Alabaster Alert System",
+        "external": true
+      }
+    ],
+    "participants": [
+      "Alabaster Alert System"
+    ],
+    "audience": [
+      "Juniper"
+    ],
+    "externalName": "Alabaster Alert System",
+    "kind": "broadcast",
+    "note": true,
+    "richestOwner": "Juniper",
+    "richestId": "103",
+    "subject": {
+      "en": "[Do not reply] Severe Health Risk Warning",
+      "fr": "[Ne pas répondre] Avertissement de risque grave pour la santé",
+      "de": "[Nicht antworten] Warnung! Hohes Gesundheitsrisiko!",
+      "ru": "[Не требует ответа] Предупреждение: серьёзная угроза здоровью",
+      "jp": "「返信禁止」至急健康警告",
+      "ko": "[발신전용] 심각한 건강 위험 경고",
+      "pt": "[Não responda] Aviso de Grave Risco de Vida.",
+      "zhs": "[请勿回复]严重健康风险警告",
+      "zht": "[請勿回復]嚴重健康風險警告"
+    }
+  }
+]

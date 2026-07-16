@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Filament — Message Reader (preview)</title>
+<style>
+  :root{
+    --bg:#050505;--screen:#0a0a0a;--fg:#cfcfcf;--fg-dim:#6f6f6f;--fg-bright:#f2f2f2;
+    --font:"Cascadia Mono","Consolas","DejaVu Sans Mono","Courier New",monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;overflow:hidden}
+  body{background:#000;color:var(--fg);font-family:var(--font);font-size:25px;line-height:1.5}
+  .app{height:100%;display:flex;padding:16px;overflow:hidden;
+    background:radial-gradient(ellipse at center,#0d0d0d 0%,#000 92%)}
+
+  .crt{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;
+    background:var(--screen);border-radius:18px;padding:34px 40px 30px;
+    box-shadow:0 0 0 2px #1a1a1a,0 0 70px rgba(120,255,180,.04),inset 0 0 160px rgba(0,0,0,.9);overflow:hidden}
+  /* static scanlines — wider & more visible */
+  .crt::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:6;mix-blend-mode:multiply;
+    background:repeating-linear-gradient(to bottom,
+      rgba(0,0,0,0) 0px,rgba(0,0,0,0) 2px,
+      rgba(0,0,0,.34) 2px,rgba(0,0,0,.34) 4px);
+    animation:crtflicker 4.5s steps(60) infinite}
+  /* vignette */
+  .crt::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:5;box-shadow:inset 0 0 120px rgba(0,0,0,.72)}
+  /* rolling highlight bands moving down the screen */
+  .scan-roll{position:absolute;inset:0;pointer-events:none;z-index:5;mix-blend-mode:screen;
+    background-image:linear-gradient(to bottom,
+      rgba(255,255,255,0) 0%,rgba(255,255,255,.05) 42%,rgba(255,255,255,.11) 50%,rgba(255,255,255,.05) 58%,rgba(255,255,255,0) 100%);
+    background-size:100% 270px;background-repeat:repeat-y;
+    animation:crtroll 5.5s linear infinite}
+  @keyframes crtroll{from{background-position-y:0}to{background-position-y:270px}}
+  @keyframes crtflicker{0%,100%{opacity:1}47%{opacity:.94}48%{opacity:1}97%{opacity:.97}}
+  .crt.no-crt::before,.crt.no-crt::after,.crt.no-crt .scan-roll{display:none}
+
+  .toolbar{position:absolute;top:12px;right:18px;z-index:10;display:flex;gap:10px}
+  .toolbar button{background:none;border:1px solid #2a2a2a;color:var(--fg-dim);font:inherit;font-size:12px;cursor:pointer;padding:1px 8px;border-radius:3px}
+  .toolbar button:hover{color:var(--fg);border-color:#3a3a3a}
+
+  .screen{position:relative;z-index:1;flex:1;min-height:0;display:flex;flex-direction:column;
+    text-shadow:0 0 2px rgba(200,220,210,.22)}
+  .fixed{flex:0 0 auto}
+  .fixed>div{white-space:pre}
+  .bracket{color:var(--fg-dim)}
+  .rule{border:none;border-top:1px solid #2a2a2a;margin:9px 0 4px}
+
+  /* option lines + tabs share the same interactive-option styling */
+  .opt,.tab{background:none;border:none;font:inherit;cursor:pointer;padding:0;color:var(--fg-dim)}
+  .opt{margin-right:.35em}
+  .optarrow{color:var(--fg-dim);padding:0 .25em}
+  .optarrow:hover{color:var(--fg-bright)}
+  .opt.sel,.tab.sel{color:var(--fg-bright)}
+  .zone .opt.sel,.zone .tab.sel{background:var(--fg-bright);color:var(--screen)}
+  .opt:hover,.tab:hover{color:var(--fg)}
+
+  /* scroll area = the only scrollable region; white in-monitor scrollbar */
+  .scroll{flex:1 1 auto;min-height:0;overflow-y:scroll;overflow-x:hidden;padding-right:6px;
+    scrollbar-width:thin;scrollbar-color:#eef0ee transparent}
+  .scroll::-webkit-scrollbar{width:11px}
+  .scroll::-webkit-scrollbar-track{background:transparent}
+  .scroll::-webkit-scrollbar-thumb{background:#eef0ee;border:2px solid var(--screen)}
+
+  .list{list-style:none;margin:0;padding:0}
+  .row{display:flex;align-items:baseline;padding:1px 4px;cursor:pointer;white-space:pre;overflow:hidden}
+  .row.cursor{color:#0a0a0a}
+  .row.cursor .dim{color:rgba(10,10,10,.7)}
+  .box{display:inline-block;width:.72em;height:.72em;margin:0 .5em;transform:translateY(.05em);background:currentColor}
+  .dim{color:var(--fg-dim)}
+  .subject-cell{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+  .letter-subject{color:var(--fg-bright);white-space:pre-wrap}
+  .letter-from{color:var(--fg-dim);margin-bottom:6px}
+  .segment{display:flex;gap:14px;margin:6px 0 18px}
+  .stripe{width:10px;flex:0 0 10px;background:currentColor;align-self:stretch}
+  .segment .body{white-space:pre-wrap;color:var(--fg)}
+  .backline{flex:0 0 auto;padding-top:8px}
+  .backline button{background:none;border:none;color:var(--fg-dim);font:inherit;cursor:pointer;padding:0}
+  .backline button:hover{color:var(--fg-bright);text-decoration:underline}
+  .center{color:var(--fg-dim);padding:40px 4px}
+
+  /* ---- timeline ---- */
+  .legend{display:flex;flex-wrap:wrap;gap:.1em .9em;font-size:.62em;color:var(--fg-dim);margin-top:2px}
+  .legchip{display:inline-flex;align-items:center;gap:.4em}
+  .legbox{width:.7em;height:.7em;display:inline-block}
+  .tl-scroll{overflow-x:auto}
+  .tl-svg{display:block;font-family:var(--font)}
+  .tl-svg text{font-family:var(--font)}
+  .tl-thread{cursor:pointer}
+  .tl-thread:hover .tl-hit{fill:rgba(255,255,255,.05)}
+  .tl-note{cursor:pointer}
+  .tl-note:hover{fill:rgba(255,255,255,.12)}
+  .tl-cards{display:flex;flex-direction:column;gap:6px;font-size:.72em}
+  .tl-week{color:var(--fg-dim);border-bottom:1px solid #2a2a2a;margin:12px 0 4px;padding-bottom:2px;letter-spacing:.08em}
+  .tl-card{border-left:4px solid var(--fg-dim);padding:3px 0 5px 12px;cursor:pointer}
+  .tl-card:hover{background:#141414}
+  .tl-card.grp{background:rgba(255,255,255,.025)}
+  .tl-card-head{display:flex;align-items:center;flex-wrap:wrap;gap:.15em}
+  .tl-day{color:var(--fg-dim);margin-right:.7em;min-width:2.4em}
+  .tl-chip{display:inline-flex;align-items:center;gap:.35em}
+  .tl-chipbox{width:.7em;height:.7em;display:inline-block}
+  .tl-arrow{color:var(--fg-dim)}
+  .tl-tag{color:var(--fg-dim)}
+  .tl-subj{color:var(--fg-dim);padding-left:3.1em;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+</head>
+<body>
+<div class="app"><div class="crt" id="crt"><div class="scan-roll"></div><div class="toolbar" id="toolbar"></div><div class="screen" id="screen"></div></div></div>
+<script>
+const LOCALE_LABELS={en:"EN",fr:"FR",de:"DE",ru:"RU",jp:"JP",ko:"KO",pt:"PT",zhs:"ZH-S",zht:"ZH-T"};
+let DATA=null;
+// state
+const S={owner:"Juniper",tab:"messages",period:"all",locale:"en",crt:true,
+  zone:"list",            // crew | period | tabs | list | detail
+  listIdx:0, openId:null,
+  follow:false,           // when true, keep the list cursor centered (keyboard/close, not mouse)
+  view:"reader",          // reader | timeline
+  detailOrigin:"reader"}; // where an opened entry should return to on close
+const scrollMem={list:0,detail:0,timeline:0};
+let lastMode="list";       // which view the on-screen .scroll currently belongs to
+let mouseMoved=false;      // gates hover: only re-cursor on real mouse movement, not DOM rebuilds
+
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+
+/* ---------- data helpers ---------- */
+function owners(){return DATA.meta.owners.map(o=>o.name)}
+function hasLogs(owner){return !!(DATA.logs[owner]&&DATA.logs[owner].length)}
+function items(owner=S.owner,tab=S.tab){return (tab==="messages"?DATA.messages[owner]:DATA.logs[owner])||[]}
+function weeksFor(list){return [...new Set(list.map(x=>x.weekId))].filter(w=>w>0).sort((a,b)=>a-b)}
+function periodOptions(){
+  const all={value:"all",label:uiWord("all")};
+  if(S.owner==="Corrupted")return [all];   // corrupted: no week filter
+  return [all,...weeksFor(items()).map(w=>({value:String(w),label:weekLabel(w)}))];
+}
+function visible(){const it=items();return S.period==="all"?it:it.filter(x=>String(x.weekId)===S.period)}
+function color(key){return DATA.meta.colors[key]||DATA.meta.colors.external}
+function tr(o){return (o&&(o[S.locale]||o.en))||""}
+function uiWord(k){const u=DATA.meta.ui[k];return (u&&(u[S.locale]||u.en))||k}
+function nameOf(en){const n=DATA.meta.names[en];if(n)return n[S.locale]||n.en;if(en==="Corrupted")return uiWord("corrupted");return en}
+function weekLabel(n){const L=S.locale;
+  if(L==="jp")return "第"+n+"週"; if(L==="zhs")return "第"+n+"周"; if(L==="zht")return "第"+n+"週"; if(L==="ko")return n+"주차";
+  return uiWord("week")+" "+n}
+function entryLabel(l){return uiWord("entry")+" "+l.n}
+
+/* ---------- state transitions ---------- */
+function clampPeriod(){const ok=periodOptions().some(o=>o.value===S.period);if(!ok)S.period="all"}
+function afterListChange(){S.listIdx=0;scrollMem.list=0}
+function applyOwner(name){S.owner=name;if(S.tab==="logs"&&!hasLogs(name))S.tab="messages";clampPeriod();afterListChange()}
+function applyPeriod(v){S.period=v;afterListChange()}
+function applyTab(t){if(t==="logs"&&!hasLogs(S.owner))return;S.tab=t;clampPeriod();afterListChange()}
+function openDetail(id,origin){S.openId=id;S.zone="detail";S.detailOrigin=origin||"reader";scrollMem.detail=0}
+function closeDetail(){
+  if(S.detailOrigin==="timeline"){S.openId=null;S.view="timeline";S.detailOrigin="reader";return}
+  S.openId=null;S.zone="list";S.follow="center";
+}
+
+/* ---------- rendering ---------- */
+// multi-button line (crew): every option shown at once, current one highlighted.
+function optionLine(prefix,options,selectedValue,zoneName,onPick){
+  const wrap=el("div",S.zone===zoneName?"zone":null);
+  wrap.appendChild(document.createTextNode(prefix));
+  options.forEach(o=>{
+    const b=el("button","opt"+(o.value===selectedValue?" sel":""),"["+o.label+"]");
+    b.onmousedown=e=>{e.preventDefault();onPick(o.value);S.zone=zoneName;render()};
+    wrap.appendChild(b);
+  });
+  return wrap;
+}
+// single-value control (period): shows only the current option; click = next (arrows also cycle).
+function cycler(prefix,label,zoneName,onNext){
+  const wrap=el("div",S.zone===zoneName?"zone":null);
+  wrap.appendChild(document.createTextNode(prefix));
+  const b=el("button","opt sel","["+label+"]");
+  b.onmousedown=e=>{e.preventDefault();onNext();S.zone=zoneName;render()};
+  wrap.appendChild(b);
+  return wrap;
+}
+function cyclePeriod(dir){const po=periodOptions();let i=po.findIndex(o=>o.value===S.period);if(i<0)i=0;i=(i+dir+po.length)%po.length;applyPeriod(po[i].value)}
+
+function render(){
+  const {meta}=DATA;
+  // toolbar
+  const tb=document.getElementById("toolbar");tb.innerHTML="";
+  const cB=el("button",null,S.crt?"[C] CRT ✓":"[C] CRT ✗");
+  cB.onmousedown=e=>{e.preventDefault();toggleCrt()};
+  const lB=el("button",null,"[L] "+LOCALE_LABELS[S.locale]);
+  lB.onmousedown=e=>{e.preventDefault();cycleLocale()};
+  const vB=el("button",null,S.view==="timeline"?"[T] Mail":"[T] Timeline");
+  vB.onmousedown=e=>{e.preventDefault();toggleView()};
+  tb.appendChild(vB);tb.appendChild(cB);tb.appendChild(lB);
+
+  // save the on-screen scroll position under the mode it actually belongs to (lastMode)
+  const prev=document.querySelector(".scroll");
+  if(prev)scrollMem[lastMode]=prev.scrollTop;
+
+  const scr=document.getElementById("screen");scr.innerHTML="";
+  const newMode=S.view==="timeline"?"timeline":(S.openId!=null?"detail":"list");
+  if(S.view==="timeline") renderTimeline(scr);
+  else if(S.openId!=null) renderDetail(scr); else renderList(scr,meta);
+
+  // restore scroll for the new view
+  const sc=document.querySelector(".scroll");
+  if(sc){
+    sc.scrollTop=scrollMem[newMode];
+    // keyboard nav keeps the cursor just in view ("nearest"); closing an entry re-centres it
+    if(S.zone==="list"&&S.follow){const c=sc.querySelector(".row.cursor");if(c)c.scrollIntoView({block:S.follow})}
+  }
+  S.follow=false;
+  lastMode=newMode;
+}
+
+function renderList(scr,meta){
+  const fixed=el("div","fixed");
+  fixed.appendChild(el("div",null,"(C)Filament Corporation 1983"));
+  fixed.appendChild(el("div",null," "));
+  fixed.appendChild(el("div",null,"[LabL]Initialised. Recovery Mode Activated."));
+  fixed.appendChild(el("div",null,"E:\\RemovableStorage"));
+  fixed.appendChild(optionLine("Username:",owners().map(n=>({value:n,label:nameOf(n)})),S.owner,"crew",applyOwner));
+  const curP=periodOptions().find(o=>o.value===S.period)||periodOptions()[0];
+  fixed.appendChild(cycler("Period:",curP.label,"period",()=>cyclePeriod(1)));
+
+  // tab line
+  const tabs=el("div",S.zone==="tabs"?"zone":null);
+  tabs.appendChild(el("span","bracket","-["));
+  const tM=el("button","tab"+(S.tab==="messages"?" sel":""),uiWord("messages"));
+  tM.onmousedown=e=>{e.preventDefault();applyTab("messages");S.zone="tabs";render()};
+  tabs.appendChild(tM);
+  if(hasLogs(S.owner)){
+    tabs.appendChild(el("span","bracket","]-["));
+    const tL=el("button","tab"+(S.tab==="logs"?" sel":""),uiWord("logs"));
+    tL.onmousedown=e=>{e.preventDefault();applyTab("logs");S.zone="tabs";render()};
+    tabs.appendChild(tL);
+  }
+  tabs.appendChild(el("span","bracket","]-"));
+  fixed.appendChild(tabs);
+  fixed.appendChild(el("hr","rule"));
+  scr.appendChild(fixed);
+
+  // scrollable list
+  const wrap=el("div","scroll");
+  const vis=visible();
+  if(!vis.length){wrap.appendChild(el("div","center","No "+S.tab+" for this selection."));}
+  else{
+    const ul=el("ul","list");
+    vis.forEach((m,i)=>{
+      const cur=S.zone==="list"&&i===S.listIdx;
+      const li=el("li","row"+(cur?" cursor":""));
+      if(S.tab==="messages"){
+        if(cur)li.style.background=color(m.topicStarterKey);
+        li.appendChild(el("span","dim","[[S.A."+m.day+"]"));
+        const box=el("span","box");box.style.color=cur?"#0a0a0a":color(m.topicStarterKey);li.appendChild(box);
+        li.appendChild(el("span",null,nameOf(m.sender)));
+        li.appendChild(el("span","dim","--"));
+        li.appendChild(el("span","subject-cell",tr(m.subject)+"]"));
+      }else{
+        if(cur)li.style.background="#2c2c2c";
+        li.appendChild(el("span","dim","["));
+        li.appendChild(el("span","subject-cell",entryLabel(m)));
+        li.appendChild(el("span","dim","]"));
+      }
+      // mouse hover shares the cursor, but only on real mouse movement (ignored right after a keypress)
+      li.onmouseenter=()=>{if(!mouseMoved)return;mouseMoved=false;if(S.zone!=="list"||S.listIdx!==i){S.zone="list";S.listIdx=i;render()}};
+      li.onmousedown=e=>{e.preventDefault();S.zone="list";S.listIdx=i;openDetail(m.id);render()};
+      ul.appendChild(li);
+    });
+    wrap.appendChild(ul);
+  }
+  scr.appendChild(wrap);
+}
+
+function renderDetail(scr){
+  const list=visible();
+  const m=list.find(x=>x.id===S.openId);
+  if(!m){closeDetail();return renderList(scr,DATA.meta)}
+  const fixed=el("div","fixed");
+  fixed.appendChild(el("div",null,"(C)Filament Corporation 1983"));
+  fixed.appendChild(el("div",null," "));
+  if(S.tab==="messages"){
+    fixed.appendChild(el("div","letter-subject","["+m.code+"] "+tr(m.subject)));
+    fixed.appendChild(el("div","letter-from",uiWord("from")+":"+nameOf(m.sender)));
+  }else{
+    fixed.appendChild(el("div","letter-subject","["+entryLabel(m)+"]"));
+  }
+  scr.appendChild(fixed);
+
+  const wrap=el("div","scroll");
+  if(S.tab==="messages"){
+    m.segments.forEach(s=>{const body=tr(s.text);if(!body)return;
+      const seg=el("div","segment");const st=el("div","stripe");st.style.color=color(s.colorKey);
+      seg.appendChild(st);seg.appendChild(el("div","body",body));wrap.appendChild(seg);});
+  }else{
+    const seg=el("div","segment");seg.appendChild(el("div","body",tr(m.body)));wrap.appendChild(seg);
+  }
+  scr.appendChild(wrap);
+
+  const bl=el("div","backline");
+  const b=el("button",null,"[Back]");b.onmousedown=e=>{e.preventDefault();closeDetail();render()};
+  bl.appendChild(b);scr.appendChild(bl);
+}
+
+/* ---------- timeline / narrative map ---------- */
+const SVGNS="http://www.w3.org/2000/svg";
+const SWAN_COLOR="#a9c7e0";
+function svgEl(tag,attrs,txt){const e=document.createElementNS(SVGNS,tag);for(const k in attrs)e.setAttribute(k,String(attrs[k]));if(txt!=null)e.textContent=txt;return e}
+function svgText(x,y,str,o){o=o||{};return svgEl("text",{x,y,fill:o.fill||"#cfcfcf","font-size":o.size||12,"text-anchor":o.anchor||"start"},str)}
+function harrow(g,x1,x2,y,col){const dir=x2>=x1?1:-1;const hx=x2-dir*7;
+  g.appendChild(svgEl("line",{x1,y1:y,x2:hx,y2:y,stroke:col,"stroke-width":2}));
+  g.appendChild(svgEl("polygon",{points:x2+","+y+" "+hx+","+(y-4)+" "+hx+","+(y+4),fill:col}));}
+function vline(g,x,y1,y2,col){const dir=y2>=y1?1:-1;const hy=y2-dir*7;
+  g.appendChild(svgEl("line",{x1:x,y1,x2:x,y2:hy,stroke:col,"stroke-width":2}));
+  g.appendChild(svgEl("polygon",{points:x+","+y2+" "+(x-4)+","+hy+" "+(x+4)+","+hy,fill:col}));}
+function dotAt(g,x,y,col,r){g.appendChild(svgEl("circle",{cx:x,cy:y,r:r||4,fill:col}))}
+function trunc(s,n){s=s||"";return s.length>n?s.slice(0,n-1)+"…":s}
+function LIFELINES(){return DATA.meta.timelineLifelines}
+function lifelineColor(name){return String(name).toLowerCase()==="swan"?SWAN_COLOR:(DATA.meta.colors[String(name).toLowerCase()]||DATA.meta.colors.external)}
+function authorColor(a){return lifelineColor(a)}
+function lifeIndex(a){const n=LIFELINES();for(let i=0;i<n.length;i++)if(n[i].toLowerCase()===String(a).toLowerCase())return i;return -1}
+function displayNameOf(a){const n=LIFELINES();for(const nm of n)if(nm.toLowerCase()===String(a).toLowerCase())return nameOf(nm);return a}
+
+function toggleView(){S.view=S.view==="timeline"?"reader":"timeline";render()}
+function openThreadInReader(t){
+  // open the FULLEST copy of the conversation (richest mailbox), not an arbitrary audience member
+  const owner=t.richestOwner||(t.audience&&t.audience[0])||"Vermillion";
+  const m=(DATA.messages[owner]||[]).find(x=>x.id===t.richestId)||(DATA.messages[owner]||[]).find(x=>x.code===t.code);
+  S.view="reader";S.owner=owner;S.tab="messages";S.period="all";S.zone="list";
+  if(m){const idx=visible().findIndex(x=>x.id===m.id);S.listIdx=idx<0?0:idx;openDetail(m.id,"timeline");}
+  render();
+}
+
+function renderTimeline(scr){
+  const fixed=el("div","fixed");
+  fixed.appendChild(el("div",null,"(C)Filament Corporation 1983 — Narrative Map"));
+  // legend
+  const leg=el("div","legend");
+  LIFELINES().forEach(nm=>{const c=el("span","legchip");const bx=el("span","legbox");bx.style.background=lifelineColor(nm);c.appendChild(bx);c.appendChild(el("span",null,nameOf(nm)));leg.appendChild(c);});
+  fixed.appendChild(leg);
+  fixed.appendChild(el("hr","rule"));
+  scr.appendChild(fixed);
+
+  const wrap=el("div","scroll tl-scroll");
+  wrap.appendChild(seqLayout(DATA.timeline||[]));
+  scr.appendChild(wrap);
+}
+
+function threadGroup(t){const g=svgEl("g",{class:"tl-thread"});g.onmousedown=e=>{e.preventDefault();openThreadInReader(t)};return g}
+
+function abbrev(name){const w=String(name||"").trim().split(/\s+/);return w.length>1?w.map(x=>x[0]).join("").toUpperCase():name;}
+/** Wrap `s` to at most `maxLines` lines of `maxChars`, ellipsising if it still overflows. */
+function wrapText(s,maxChars,maxLines){
+  s=String(s||"").replace(/\s+/g," ").trim();
+  if(!s)return [];
+  const words=s.split(" "),lines=[];let cur="",i=0;
+  for(;i<words.length;i++){
+    let w=words[i];
+    const t=cur?cur+" "+w:w;
+    if(t.length<=maxChars){cur=t;continue;}
+    if(cur){lines.push(cur);cur="";}
+    if(lines.length>=maxLines)break;
+    cur=w.length>maxChars?w.slice(0,maxChars):w;
+  }
+  if(cur&&lines.length<maxLines){lines.push(cur);i=words.length;}
+  if(lines.length>maxLines)lines.length=maxLines;
+  if(i<words.length&&lines.length){                       // ran out of room -> ellipsis
+    const last=lines[lines.length-1];
+    lines[lines.length-1]=(last.length>maxChars-1?last.slice(0,maxChars-1):last)+"…";
+  }
+  return lines;
+}
+// a reply targets the PREVIOUS different speaker (the person being replied to); u0 handled separately
+function prevTargetIdx(utt,i){const from=lifeIndex(utt[i].author);
+  for(let j=i-1;j>=0;j--){const k=lifeIndex(utt[j].author);if(k>=0&&k!==from)return k;}
+  for(let j=i+1;j<utt.length;j++){const k=lifeIndex(utt[j].author);if(k>=0&&k!==from)return k;}
+  return -1;}
+// the other party of a dialog original = next different speaker
+function nextTargetIdx(utt,i){const from=lifeIndex(utt[i].author);
+  for(let j=i+1;j<utt.length;j++){const k=lifeIndex(utt[j].author);if(k>=0&&k!==from)return k;}
+  for(let j=i-1;j>=0;j--){const k=lifeIndex(utt[j].author);if(k>=0&&k!==from)return k;}
+  return -1;}
+
+function seqLayout(threads){
+  const names=LIFELINES(),n=names.length;
+  const avail=(document.getElementById("screen").clientWidth||1700);
+  const width=Math.max(900,avail-24);
+  const leftPad=54,gutterMin=250,SHRINK=0.92;   // squeeze lifelines ~8% to widen the header gutter
+  const colW=((width-leftPad-gutterMin)/n)*SHRINK;
+  const X=i=>leftPad+(i+0.5)*colW;
+  const subjX=leftPad+n*colW+16;
+  const gutterW=Math.max(140,width-subjX-10);
+  const SUBJ_SIZE=15,LINE_H=17,SUBJ_FILL="#bcbcbc";   // bigger + brighter: CRT hurts small dim text
+  const subjMaxChars=Math.max(14,Math.floor(gutterW/(SUBJ_SIZE*0.6)));
+  const rowH=26,gap=16,weekGap=32,topPad=36;
+  const svg=svgEl("svg",{class:"tl-svg",width,height:10});
+  // arrows are coloured solely by the sender
+  const arrow=(g,x1,x2,y,col)=>{const dir=x2>=x1?1:-1,hx=x2-dir*9;
+    g.appendChild(svgEl("line",{x1,y1:y,x2:hx,y2:y,stroke:col,"stroke-width":2.5}));
+    g.appendChild(svgEl("polygon",{points:x2+","+y+" "+hx+","+(y-5)+" "+hx+","+(y+5),fill:col}));};
+  const CREW=n-1,BROADCAST_MIN=4;   // crew lifelines are 0..CREW-1; Swan is n-1
+  // dashed broadcast line. box=[x1,x2] limits it to a chatroom; else it spans all lifelines
+  // (incl. Swan, who can read to-all mail).
+  const dashRow=(g,y,col,senderIdx,box)=>{
+    const x1=box?box[0]:X(0)-colW*0.15,x2=box?box[1]:X(n-1)+colW*0.15;  // clamped overhang
+    g.appendChild(svgEl("line",{x1,y1:y,x2,y2:y,stroke:col,"stroke-width":1.5,"stroke-dasharray":"3 4","stroke-opacity":0.85}));
+    if(senderIdx>=0)dotAt(g,X(senderIdx),y,col,4);
+  };
+
+  // separate private notes (TFC/Alabaster personalized) and group them by subject into one row each
+  const regular=[],noteMap=new Map();
+  for(const t of threads){
+    if(t.note){const k=(t.subject.en||t.code)+"@"+t.week;(noteMap.get(k)||noteMap.set(k,[]).get(k)).push(t);}
+    else regular.push(t);
+  }
+  const items=regular.map(t=>({type:"thread",t,seq:t.seq,week:t.week,day:t.day}));
+  for(const list of noteMap.values())items.push({type:"note",list,seq:Math.min(...list.map(t=>t.seq)),week:list[0].week,day:list[0].day});
+  items.sort((a,b)=>a.seq-b.seq);
+
+  const body=svgEl("g",{});
+  let y=topPad,curWeek=null;
+  const weekBand=(wk)=>{y+=weekGap;body.appendChild(svgEl("line",{x1:0,y1:y-14,x2:width,y2:y-14,stroke:"#333"}));
+    body.appendChild(svgText(6,y-18,weekLabel(wk),{fill:"#8a8a8a",size:14}));};
+
+  // group consecutive items by day so each day renders ONE merged label cell
+  const dayGroups=[];
+  for(const it of items){const last=dayGroups[dayGroups.length-1];
+    if(last&&last.day===it.day&&last.week===it.week)last.items.push(it);
+    else dayGroups.push({day:it.day,week:it.week,items:[it]});}
+
+  for(const dg of dayGroups){
+    if(dg.week!==curWeek){curWeek=dg.week;weekBand(curWeek);}
+    const dayTop=y;
+    for(const it of dg.items){
+    if(it.type==="note"){
+      const lines=wrapText(tr(it.list[0].subject),subjMaxChars,2);
+      const nrows=Math.max(1,lines.length),top=y;
+      const g=svgEl("g",{class:"tl-thread"});
+      g.appendChild(svgEl("rect",{x:0,y:top-4,width,height:nrows*rowH+8,fill:"transparent",class:"tl-hit"}));
+      const gray=DATA.meta.colors.external||"#9aa0a6";
+      it.list.forEach(t=>{const ri=lifeIndex((t.audience||[])[0]);if(ri<0)return;
+        const nw=colW*0.66,nx=X(ri)-nw/2;
+        const rect=svgEl("rect",{x:nx,y:top,width:nw,height:20,rx:6,fill:"rgba(255,255,255,0.05)",stroke:gray,"stroke-width":1.5,class:"tl-note"});
+        rect.onmousedown=e=>{e.preventDefault();openThreadInReader(t)};
+        g.appendChild(rect);
+        const txt=svgText(X(ri),y+14,abbrev(t.externalName||"note"),{anchor:"middle",fill:gray,size:12});
+        txt.setAttribute("pointer-events","none");g.appendChild(txt);
+      });
+      lines.forEach((ln,i)=>g.appendChild(svgText(subjX,y+13+i*LINE_H,ln,{fill:SUBJ_FILL,size:SUBJ_SIZE})));
+      body.appendChild(g);y+=nrows*rowH+gap;continue;
+    }
+    const t=it.t,utt=t.utterances,k=utt.length,senderIdx=lifeIndex(t.starter);
+    const audSet=new Set(t.audience.map(o=>lifeIndex(o)).filter(i=>i>=0));
+    const isGroup=t.participants.length>=3;
+    const broadcast=(k===1)?(t.audience.length>=BROADCAST_MIN||senderIdx<0):(isGroup&&t.audience.length>=BROADCAST_MIN);
+    const px=t.participants.map(p=>lifeIndex(p)).filter(i=>i>=0).map(X);
+    const box=px.length?[Math.min(...px)-18,Math.max(...px)+18]:null;
+    const starterCol=authorColor(t.starter);
+    const rows=[];
+    if(k===1){
+      if(broadcast)rows.push({kind:"dash"});
+      else{const recips=[...audSet].filter(i=>i!==senderIdx);
+        if(recips.length&&senderIdx>=0)recips.forEach(to=>rows.push({kind:"arrow",from:senderIdx,to,col:starterCol}));
+        else if(senderIdx>=0)rows.push({kind:"dot",at:senderIdx,col:starterCol});
+        else rows.push({kind:"dash"});}
+    }else{
+      // u0 (original)
+      if(isGroup&&broadcast)rows.push({kind:"dash",box:box});
+      else if(isGroup){const recips=[...audSet].filter(i=>i!==senderIdx);
+        if(recips.length&&senderIdx>=0)recips.forEach(to=>rows.push({kind:"arrow",from:senderIdx,to,col:starterCol}));
+        else{const to=nextTargetIdx(utt,0);if(senderIdx>=0&&to>=0)rows.push({kind:"arrow",from:senderIdx,to,col:starterCol});}}
+      else{const to=nextTargetIdx(utt,0);if(senderIdx>=0&&to>=0)rows.push({kind:"arrow",from:senderIdx,to,col:starterCol});}
+      // replies u1.. target the PREVIOUS different speaker
+      for(let i=1;i<k;i++){const from=lifeIndex(utt[i].author),to=prevTargetIdx(utt,i);
+        if(from>=0&&to>=0)rows.push({kind:"arrow",from,to,col:authorColor(utt[i].author)});}
+    }
+    if(!rows.length)rows.push({kind:"dot",at:Math.max(0,senderIdx),col:starterCol});
+
+    // header wraps into whatever vertical space the thread has; a 1-row mail with a long
+    // header grows to 2 rows rather than being cut off by the screen edge.
+    const subjText=(t.externalName?"("+abbrev(t.externalName)+") ":"")+tr(t.subject);
+    const lines=wrapText(subjText,subjMaxChars,Math.max(2,Math.min(rows.length,4)));
+    const nr=Math.max(rows.length,lines.length),top=y;
+    const g=threadGroup(t);
+    g.appendChild(svgEl("rect",{x:0,y:top-4,width,height:nr*rowH+8,fill:"transparent",class:"tl-hit"}));
+    if(isGroup&&box)g.appendChild(svgEl("rect",{x:box[0],y:top-4,width:box[1]-box[0],height:nr*rowH+8,fill:"rgba(255,255,255,0.04)",stroke:"#4a4a4a","stroke-dasharray":"2 3",rx:4}));
+    rows.forEach((r,idx)=>{const yy=y+9+idx*rowH;
+      if(r.kind==="arrow")arrow(g,X(r.from),X(r.to),yy,r.col);
+      else if(r.kind==="dot")dotAt(g,X(r.at),yy,r.col,5);
+      else dashRow(g,yy,starterCol,senderIdx,r.box);});
+    lines.forEach((ln,i)=>g.appendChild(svgText(subjX,y+12+i*LINE_H,ln,{fill:SUBJ_FILL,size:SUBJ_SIZE})));
+    body.appendChild(g);y+=nr*rowH+gap;
+    }
+    // merged day cell: one big D[n] centred over the whole day + a faint day separator
+    const dayBot=y-gap;
+    body.appendChild(svgText(8,(dayTop+dayBot)/2+6,"D"+dg.day,{fill:"#9a9a9a",size:17}));
+    body.appendChild(svgEl("line",{x1:0,y1:dayBot+gap/2,x2:width,y2:dayBot+gap/2,stroke:"#1e1e1e"}));
+  }
+  const height=y+topPad;
+  svg.setAttribute("height",height);svg.setAttribute("viewBox","0 0 "+width+" "+height);
+  for(let i=0;i<n;i++)svg.appendChild(svgEl("line",{x1:X(i),y1:22,x2:X(i),y2:height,stroke:lifelineColor(names[i]),"stroke-opacity":0.28}));
+  for(let i=0;i<n;i++)svg.appendChild(svgText(X(i),15,trunc(nameOf(names[i]),12),{anchor:"middle",fill:lifelineColor(names[i]),size:15}));
+  svg.appendChild(body);
+  return svg;
+}
+
+/* ---------- global actions ---------- */
+function toggleCrt(){S.crt=!S.crt;document.getElementById("crt").classList.toggle("no-crt",!S.crt);render()}
+function cycleLocale(){const k=DATA.meta.locales;S.locale=k[(k.indexOf(S.locale)+1)%k.length];render()}
+
+/* ---------- keyboard ---------- */
+const DIRS={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right",
+  w:"up",s:"down",a:"left",d:"right",W:"up",S:"down",A:"left",D:"right"};
+
+function move(dir){
+  if(S.view==="timeline"){
+    const sc=document.querySelector(".scroll");
+    if(sc)sc.scrollTop+=(dir==="down"?90:dir==="up"?-90:0);
+    return;
+  }
+  if(S.zone==="detail"){
+    const sc=document.querySelector(".scroll");
+    if(!sc)return;
+    if(dir==="up")sc.scrollTop-=26;
+    else if(dir==="down")sc.scrollTop+=26;
+    else if(dir==="left"){closeDetail();render()}
+    return;
+  }
+  if(S.zone==="crew"){
+    const os=owners();let i=os.indexOf(S.owner);
+    if(dir==="left"&&i>0){applyOwner(os[i-1]);render()}
+    else if(dir==="right"&&i<os.length-1){applyOwner(os[i+1]);render()}
+    else if(dir==="down"){S.zone="period";render()}
+    return;
+  }
+  if(S.zone==="period"){
+    if(dir==="left"){cyclePeriod(-1);render()}
+    else if(dir==="right"){cyclePeriod(1);render()}
+    else if(dir==="up"){S.zone="crew";render()}
+    else if(dir==="down"){S.zone="tabs";render()}
+    return;
+  }
+  if(S.zone==="tabs"){
+    if(dir==="left"){applyTab("messages");render()}          // no loop: from messages does nothing
+    else if(dir==="right"){applyTab("logs");render()}        // guarded: no-op if no logs
+    else if(dir==="up"){S.zone="period";render()}
+    else if(dir==="down"){S.zone="list";S.listIdx=0;S.follow="nearest";render()}
+    return;
+  }
+  if(S.zone==="list"){
+    const vis=visible();
+    if(dir==="up"){if(S.listIdx<=0){S.zone="tabs";render()}else{S.listIdx--;S.follow="nearest";render()}}
+    else if(dir==="down"){if(S.listIdx<vis.length-1){S.listIdx++;S.follow="nearest";render()}}
+    return;
+  }
+}
+
+document.addEventListener("mousemove",()=>{mouseMoved=true});
+// the timeline SVG is sized from a measured width, so it must be rebuilt when the window resizes
+if(typeof window!=="undefined"){let rz=null;window.addEventListener("resize",()=>{
+  if(!DATA||S.view!=="timeline")return;clearTimeout(rz);rz=setTimeout(()=>render(),120);});}
+document.addEventListener("keydown",e=>{
+  if(!DATA)return;
+  if(e.key==="c"||e.key==="C"){toggleCrt();return}
+  if(e.key==="l"||e.key==="L"){cycleLocale();return}
+  if(e.key==="t"||e.key==="T"){toggleView();return}
+  if(e.key==="Escape"||e.key==="q"||e.key==="Q"||e.key==="Backspace"){
+    if(S.view==="timeline"){S.view="reader";render();return}
+    if(S.zone==="detail"){closeDetail();render()}return;
+  }
+  if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){
+    if(S.zone==="period"){e.preventDefault();cyclePeriod(1);render();return}  // Enter/Space = next period
+  }
+  if(e.key==="Enter"||e.key==="e"||e.key==="E"){
+    if(S.zone==="list"){const vis=visible();const m=vis[S.listIdx];if(m){openDetail(m.id);render()}}
+    return;
+  }
+  const dir=DIRS[e.key];
+  if(dir){e.preventDefault();move(dir)}
+});
+
+/* ---------- boot ---------- */
+(async function(){
+  try{
+    const [messages,logs,meta,timeline]=await Promise.all([
+      fetch("public/data/messages.json").then(r=>r.json()),
+      fetch("public/data/logs.json").then(r=>r.json()),
+      fetch("public/data/meta.json").then(r=>r.json()),
+      fetch("public/data/timeline.json").then(r=>r.json()),
+    ]);
+    DATA={messages,logs,meta,timeline};
+    render();
+  }catch(e){
+    document.getElementById("screen").innerHTML='<div class="center">Failed to load data. Run <code>npm run parse:node</code> first, then reload.<br>'+String(e)+'</div>';
+  }
+})();
+</script>
+</body>
+</html>

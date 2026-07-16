@@ -1,0 +1,11 @@
+# This repo publishes exactly one thing: the GitHub Page in docs/.
+# Everything is ignored by default, so nothing (game files, parser, tooling,
+# scratch files) can ever leak in by accident. Add to the allowlist deliberately.
+
+/*
+
+# --- the only files that ship ---
+!/docs/
+!/README.md
+!/LICENSE
+!/.gitignore

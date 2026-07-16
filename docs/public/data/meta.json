@@ -1,0 +1,258 @@
+{
+  "generatedAt": "2026-07-16T16:09:46.713Z",
+  "owners": [
+    {
+      "name": "Juniper",
+      "colorId": 1,
+      "colorKey": "juniper"
+    },
+    {
+      "name": "Vermillion",
+      "colorId": 2,
+      "colorKey": "vermillion"
+    },
+    {
+      "name": "Pistachio",
+      "colorId": 3,
+      "colorKey": "pistachio"
+    },
+    {
+      "name": "Canary",
+      "colorId": 4,
+      "colorKey": "canary"
+    },
+    {
+      "name": "Aubergine",
+      "colorId": 6,
+      "colorKey": "aubergine"
+    },
+    {
+      "name": "Marmalade",
+      "colorId": 5,
+      "colorKey": "marmalade"
+    },
+    {
+      "name": "Corrupted",
+      "colorId": -1,
+      "colorKey": "corrupted"
+    }
+  ],
+  "crew": {
+    "0": {
+      "key": "external",
+      "name": "External"
+    },
+    "1": {
+      "key": "juniper",
+      "name": "Juniper"
+    },
+    "2": {
+      "key": "vermillion",
+      "name": "Vermillion"
+    },
+    "3": {
+      "key": "pistachio",
+      "name": "Pistachio"
+    },
+    "4": {
+      "key": "canary",
+      "name": "Canary"
+    },
+    "5": {
+      "key": "marmalade",
+      "name": "Marmalade"
+    },
+    "6": {
+      "key": "aubergine",
+      "name": "Aubergine"
+    }
+  },
+  "colors": {
+    "external": "#9aa0a6",
+    "juniper": "#3ec6c0",
+    "vermillion": "#e0474c",
+    "pistachio": "#9cc66b",
+    "canary": "#e6cf46",
+    "marmalade": "#e08a3c",
+    "aubergine": "#9a63c8",
+    "corrupted": "#c0398f"
+  },
+  "locales": [
+    "en",
+    "fr",
+    "de",
+    "ru",
+    "jp",
+    "ko",
+    "pt",
+    "zhs",
+    "zht"
+  ],
+  "names": {
+    "Juniper": {
+      "en": "Juniper",
+      "fr": "Juniper",
+      "de": "Wacholder",
+      "ru": "Хвоя",
+      "jp": "ジュニパー",
+      "ko": "쥬니퍼",
+      "pt": "Zimbro",
+      "zhs": "朱尼珀",
+      "zht": "朱尼珀"
+    },
+    "Vermillion": {
+      "en": "Vermillion",
+      "fr": "Vermillion",
+      "de": "Puter",
+      "ru": "Кармин",
+      "jp": "バーミリオン",
+      "ko": "버밀리온",
+      "pt": "Cinábrio",
+      "zhs": "弗米利恩",
+      "zht": "弗米利恩"
+    },
+    "Pistachio": {
+      "en": "Pistachio",
+      "fr": "Pistachio",
+      "de": "Pistazie",
+      "ru": "Фисташка",
+      "jp": "ピスタチオ",
+      "ko": "피스타치오",
+      "pt": "Pistache",
+      "zhs": "皮斯塔奇欧",
+      "zht": "皮斯塔奇歐"
+    },
+    "Canary": {
+      "en": "Canary",
+      "fr": "Canary",
+      "de": "Kanarie",
+      "ru": "Канарейка",
+      "jp": "カナリ",
+      "ko": "카나리",
+      "pt": "Canário",
+      "zhs": "卡娜莉",
+      "zht": "卡娜莉"
+    },
+    "Aubergine": {
+      "en": "Aubergine",
+      "fr": "Aubergine",
+      "de": "Aubergine",
+      "ru": "Баклажан",
+      "jp": "ナス",
+      "ko": "오버진",
+      "pt": "Berinjela",
+      "zhs": "欧泊金",
+      "zht": "歐泊金"
+    },
+    "Marmalade": {
+      "en": "Marmalade",
+      "fr": "Marmalade",
+      "de": "Mandarine",
+      "ru": "Джем",
+      "jp": "ママレード",
+      "ko": "마멀레이드",
+      "pt": "Marmelada",
+      "zhs": "玛姆雷德",
+      "zht": "瑪姆雷德"
+    },
+    "Swan": {
+      "en": "Swan",
+      "fr": "Swan",
+      "de": "Schwan",
+      "ru": "Лебедь",
+      "jp": "スワン",
+      "ko": "스완",
+      "pt": "Cisne",
+      "zhs": "天鹅",
+      "zht": "天鵝"
+    }
+  },
+  "ui": {
+    "all": {
+      "en": "All",
+      "fr": "Tous",
+      "de": "Alle",
+      "ru": "Все",
+      "jp": "すべて",
+      "ko": "전체",
+      "zhs": "全部",
+      "zht": "全部",
+      "pt": "Todos"
+    },
+    "week": {
+      "en": "Week",
+      "fr": "Semaine",
+      "de": "Woche",
+      "ru": "Неделя",
+      "jp": "週",
+      "ko": "주",
+      "zhs": "周",
+      "zht": "週",
+      "pt": "Semana"
+    },
+    "messages": {
+      "en": "Messages",
+      "fr": "Messages",
+      "de": "Nachrichten",
+      "ru": "Сообщения",
+      "jp": "メッセージ",
+      "ko": "메시지",
+      "zhs": "消息",
+      "zht": "訊息",
+      "pt": "Mensagens"
+    },
+    "logs": {
+      "en": "Logs",
+      "fr": "Journaux",
+      "de": "Protokolle",
+      "ru": "Журналы",
+      "jp": "ログ",
+      "ko": "로그",
+      "zhs": "日志",
+      "zht": "日誌",
+      "pt": "Registros"
+    },
+    "entry": {
+      "en": "Entry",
+      "fr": "Entrée",
+      "de": "Eintrag",
+      "ru": "Запись",
+      "jp": "エントリー",
+      "ko": "항목",
+      "zhs": "条目",
+      "zht": "項目",
+      "pt": "Entrada"
+    },
+    "from": {
+      "en": "From",
+      "fr": "De",
+      "de": "Von",
+      "ru": "От",
+      "jp": "差出人",
+      "ko": "보낸사람",
+      "zhs": "发件人",
+      "zht": "寄件者",
+      "pt": "De"
+    },
+    "corrupted": {
+      "en": "Corrupted",
+      "fr": "Corrompu",
+      "de": "Beschädigt",
+      "ru": "Повреждён",
+      "jp": "破損",
+      "ko": "손상됨",
+      "zhs": "损坏",
+      "zht": "損壞",
+      "pt": "Corrompido"
+    }
+  },
+  "timelineLifelines": [
+    "Juniper",
+    "Vermillion",
+    "Pistachio",
+    "Canary",
+    "Aubergine",
+    "Marmalade",
+    "Swan"
+  ]
+}

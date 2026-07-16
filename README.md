@@ -15,6 +15,8 @@ wrote what to whom, and when.
 
 ## Using it
 
+![alt text](https://github.com/MaxwellsParadigm/filament-mail-reader/blob/main/screenshots/Mail.png)
+
 - **Mail** — pick a crew member and a week, then open any message or log.
 - **T** — switch between Mail and the Narrative Map.
 - **C** — CRT effects on/off. **L** — change language.
@@ -22,12 +24,12 @@ wrote what to whom, and when.
 
 ## The narrative map
 
-Time runs downward, with one line per crew member plus the Captain.
+![alt text](https://github.com/MaxwellsParadigm/filament-mail-reader/blob/main/screenshots/Map.png)
 
-- **arrow** — someone wrote to someone, coloured by the sender
-- **dashed line** — a message sent to everyone
-- **dashed box** — a conversation between three or more people
-- **rounded note** — a private message from outside the crew
+- **Arrow** — someone wrote to someone, coloured by the sender
+- **Dashed line** — a message sent to everyone
+- **Dashed box** — a conversation between three or more people
+- **Rounded note** — a private message from outside the crew
 
 Click anything to open and read it.
 
